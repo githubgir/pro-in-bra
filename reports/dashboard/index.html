@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>US Equity Risk Meter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: control-room instrument panel, clinical and terse; the reading first, the evidence after.
+   IDEA: a four-lamp annunciator panel on a trading desk wall - each lamp one risk signal.
+   PICTURE: the big score readout with four lamps, then the long equity tape with cash periods in red.
+   COLOUR and TYPE: steel panel, black ink, white cards, alarm red only for "flag on" / cash; Inter Tight + Inter.
+   LAYOUT: dominant readout at 40% beside four long signal strips; charts and tables as full-width bands below. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#d5dbe0,#16191c);--card:light-dark(#ffffff,#1f2327);--ink:light-dark(#0b0c0d,#eef1f3);
+ --mute:light-dark(#4d565e,#a3adb6);--line:light-dark(#b9c1c8,#30363c);--grid:light-dark(#e6eaee,#2a2f34);
+ --alarm:light-dark(#e8251a,#ff4a3d);--alarmbg:light-dark(rgba(232,37,26,.10),rgba(255,74,61,.16));
+ --ok:light-dark(#0b0c0d,#eef1f3);--s1:light-dark(#257de0,#338ced);--s2:light-dark(#7a848c,#8c959d);--s3:light-dark(#f47230,#e76624)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05}h2{font-size:24px;line-height:1.15;margin-bottom:6px}
+h3{font-size:16px}
+.band{padding:clamp(24px,3.5vw,52px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);max-width:70ch;margin:10px 0 0}
+.sub{color:var(--mute);font-size:14px;margin:0 0 14px;max-width:80ch}
+.hero{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:16px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px}
+.readout{display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.big{font:600 clamp(72px,11vw,132px)/0.9 "Inter Tight",sans-serif;letter-spacing:-.02em}
+.big small{font-size:.35em;color:var(--mute)}
+.lamps{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.lamp{height:26px;border-radius:4px;background:var(--grid);border:1px solid var(--line)}
+.lamp.on{background:var(--alarm);border-color:var(--alarm)}
+.verdict{font:600 22px/1.2 "Inter Tight",sans-serif}.verdict.cash{color:var(--alarm)}
+.strips{display:grid;gap:8px}
+.strip{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:12px 16px}
+.strip.on{border-color:var(--alarm);box-shadow:inset 4px 0 0 var(--alarm)}
+.strip p{margin:0;color:var(--mute);font-size:14px;grid-column:1/-1}
+.chip{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.chip.on{background:var(--alarm);color:#fff;border-color:var(--alarm)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:16px}
+.kpi b{display:block;font:600 28px/1.1 "Inter Tight",sans-serif;white-space:nowrap}
+.kpi span{font-size:13px;color:var(--mute)}
+.fig{position:relative;min-height:380px}.fig.s{min-height:260px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin-bottom:6px}
+.legend i{display:inline-block;width:18px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.legend i.box{height:12px;width:12px;opacity:.5}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}th{color:var(--mute);font-weight:500}
+td.neg{color:var(--alarm)}tr.hl td{font-weight:600}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+.nav{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;margin-top:18px}.nav a{color:var(--ink)}
+ul.notes{padding-left:20px;max-width:85ch}ul.notes li{margin:4px 0}
+.status{color:var(--mute)}
+@media(max-width:900px){.hero,.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.big{font-size:84px}}
+@media(prefers-reduced-motion:no-preference){.lamp{transition:background .4s}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+ <h1 id="title">US equity risk meter</h1>
+ <p class="lede" id="lede">Loading data…</p>
+ <div class="hero">
+  <div class="card readout">
+   <div><div class="sub" id="asof"></div><div class="big" id="score">–<small>/4</small></div></div>
+   <div class="lamps" id="lamps" aria-label="Signal lamps"></div>
+   <div><div class="verdict" id="verdict"></div><div class="sub" id="regime" style="margin:4px 0 0"></div></div>
+  </div>
+  <div class="strips" id="strips"></div>
+ </div>
+ <div class="kpis" id="kpis"></div>
+ <nav class="nav"><a href="#growth">Growth</a><a href="#signals">Signals</a><a href="#score">Score vs returns</a><a href="#stats">Statistics</a><a href="#robust">Robustness</a><a href="#method">Method</a></nav>
+</div></header>
+
+<section class="band" id="growth" style="background:var(--card)"><div class="wrap">
+ <h2 id="growth-title">Growth of $1, log scale</h2>
+ <p class="sub" id="growth-sub"></p>
+ <div class="legend"><span><i style="background:var(--s1)"></i>Risk meter</span><span><i style="background:var(--s2)"></i>Buy &amp; hold SPY</span><span><i style="background:var(--s3)"></i>10-month SMA</span><span><i class="box" style="background:var(--alarm)"></i>Meter in cash</span></div>
+ <div class="fig" id="f-eq"></div>
+ <h3 style="margin-top:18px">Drawdown from peak</h3>
+ <div class="fig s" id="f-dd"></div>
+</div></section>
+
+<section class="band" id="signals"><div class="wrap">
+ <h2>The four signals</h2>
+ <p class="sub">Each panel shows the input, its threshold, and red shading where that signal adds a point.</p>
+ <div class="grid2">
+  <div class="card"><h3>1 · Rising volatility</h3><p class="sub">VIX and VIX3M both above their 1-year median and above their 10-day average.</p><div class="legend"><span><i style="background:var(--s1)"></i>VIX</span><span><i style="background:var(--s3)"></i>VIX3M</span><span><i style="background:var(--s2)"></i>VIX 1y median</span></div><div class="fig s" id="f-s1"></div></div>
+  <div class="card"><h3>2 · Breadth weakening</h3><p class="sub" id="s2-sub"></p><div class="legend"><span><i style="background:var(--s1)"></i>% above 200d</span><span><i style="background:var(--s3)"></i>% above 50d</span></div><div class="fig s" id="f-s2"></div></div>
+  <div class="card"><h3>3 · Single-stock volatility</h3><p class="sub">Median 21-day realised vol across members ÷ its 1-year median; flag above 1.25×.</p><div class="fig s" id="f-s3"></div></div>
+  <div class="card"><h3>4 · Credit stress</h3><p class="sub">42-day log return of HYG minus IEF. Below zero means junk yields are rising faster than Treasury yields.</p><div class="fig s" id="f-s4"></div></div>
+ </div>
+ <div class="card" style="margin-top:12px"><h3>Context: HY effective yield minus 10y Treasury (FRED, ICE BofA)</h3><p class="sub" id="hy-sub"></p><div class="fig s" id="f-hy"></div></div>
+</div></section>
+
+<section class="band" id="score" style="background:var(--card)"><div class="wrap">
+ <h2>What each score has meant for the next month</h2>
+ <p class="sub">SPY's next 21-trading-day return grouped by the meter's score that day. Windows overlap, so read this as description, not as independent evidence.</p>
+ <div class="grid2"><div class="fig s" id="f-fwd"></div><div class="scroll" id="t-fwd"></div></div>
+ <h3 style="margin-top:22px">The six deepest SPY drawdowns, and what the meter did</h3>
+ <div class="scroll" id="t-ep"></div>
+</div></section>
+
+<section class="band" id="stats"><div class="wrap">
+ <h2>Performance statistics</h2>
+ <p class="sub" id="stats-sub"></p>
+ <div class="card scroll" id="t-stats"></div>
+ <h3 style="margin-top:22px">Calendar-year returns</h3>
+ <div class="card scroll" id="t-cal"></div>
+</div></section>
+
+<section class="band" id="robust" style="background:var(--card)"><div class="wrap">
+ <h2>Robustness: rule, rebalance frequency and single signals</h2>
+ <p class="sub">Same data and costs. The published rule (cash at 3+) is highlighted. Look for a plateau rather than the best row.</p>
+ <div class="scroll" id="t-sweep"></div>
+</div></section>
+
+<section class="band" id="method"><div class="wrap">
+ <h2>Method, data and caveats</h2>
+ <ul class="notes" id="notes"></ul>
+</div></section>
+
+<script></script>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=(v,d=1)=>v==null?'–':(v*100).toFixed(d)+'%';
+const num=(v,d=2)=>v==null?'–':Number(v).toFixed(d);
+const sgn=(v,d=1)=>v==null?'–':(v>0?'+':v<0?'−':'')+Math.abs(v*100).toFixed(d)+'%';
+const NAMES={s1_volatility:'Rising volatility',s2_breadth:'Breadth weakening',s3_stock_vol:'Single-stock volatility',s4_credit:'Credit stress'};
+let D=null;
+
+const probe=document.createElement('i');probe.style.display='none';document.body.appendChild(probe);
+function css(n){probe.style.color=`var(${n})`;return getComputedStyle(probe).color||'#888'} // resolves light-dark() to rgb
+function base(extra={}){return Object.assign({paper_bgcolor:'rgba(0,0,0,0)',plot_bgcolor:'rgba(0,0,0,0)',
+ font:{family:'Inter,system-ui,sans-serif',size:12,color:css('--mute')},margin:{l:48,r:12,t:8,b:30},showlegend:false,
+ hovermode:'x unified',hoverlabel:{bgcolor:css('--card'),bordercolor:css('--line'),font:{color:css('--ink')}},
+ xaxis:{gridcolor:css('--grid'),linecolor:css('--line'),zeroline:false},
+ yaxis:{gridcolor:css('--grid'),linecolor:css('--line'),zeroline:false}},extra)}
+const CFG={responsive:true,displayModeBar:false};
+function spans(dates,flag){ // contiguous runs where flag is truthy -> shaded rects
+ const out=[];let s=null;
+ for(let i=0;i<dates.length;i++){const on=flag[i]>0;if(on&&s===null)s=i;if((!on||i===dates.length-1)&&s!==null){out.push([dates[s],dates[on?i:i-1]]);s=null}}
+ return out.map(([a,b])=>({type:'rect',xref:'x',yref:'paper',x0:a,x1:b,y0:0,y1:1,fillcolor:css('--alarm'),opacity:.13,line:{width:0},layer:'below'}));
+}
+function hline(y){return {type:'line',xref:'paper',x0:0,x1:1,y0:y,y1:y,line:{color:css('--mute'),width:1,dash:'dot'}}}
+function line(x,y,name,color,extra={}){return Object.assign({x,y,name,type:'scatter',mode:'lines',line:{color,width:2},hovertemplate:'%{y}'},extra)}
+
+function header(){
+ const c=D.current,cash=c.risk_off,on=Object.values(c.flags).filter(Boolean).length;
+ $('title').textContent=`Risk meter at ${c.score} of 4: ${cash?'move to cash':'stay invested'} in US equities`;
+ $('lede').textContent=`Four signals each add one point. At ${D.params.cash_threshold} or more the rule holds T-bills instead of SPY. Free data from Yahoo Finance, FRED and Wikipedia; backtest from ${D.start}.`;
+ $('asof').textContent=`Reading as of ${c.date} close`;
+ $('score').innerHTML=`${c.score}<small>/4</small>`;
+ $('lamps').innerHTML=Object.entries(c.flags).map(([k,v])=>`<div class="lamp ${v?'on':''}" title="${esc(NAMES[k])}: ${v?'flag on':'clear'}"></div>`).join('');
+ $('verdict').textContent=cash?'In cash (T-bills)':'Invested in SPY';$('verdict').className='verdict'+(cash?' cash':'');
+ const d5=c.score-c.score_5d_ago;
+ $('regime').textContent=`Same regime since ${c.regime_since} (${c.days_in_regime} trading days). Score ${d5===0?'unchanged':(d5>0?'up '+d5:'down '+(-d5))} over the past week.`;
+ const S=[
+  ['s1_volatility',`VIX ${num(c.vix,1)} vs 1y median ${num(c.vix_normal,1)} and 10d avg ${num(c.vix_trend,1)}; VIX3M ${num(c.vix3m,1)} vs ${num(c.vix3m_normal,1)} and ${num(c.vix3m_trend,1)}.`],
+  ['s2_breadth',`${pct(c.pct200,0)} of members above their 200-day average (flag below ${pct(D.params.breadth_level,0)}); % above 50-day moved ${sgn(c.pct50_chg,0).replace('%',' pts')} in ${D.params.breadth_drop_window} days.`],
+  ['s3_stock_vol',`Median stock vol ${pct(c.stock_vol,0)} vs normal ${pct(c.stock_vol_normal,0)}: ${num(c.stock_vol_ratio,2)}× (flag above ${num(D.params.stock_vol_ratio,2)}×).`],
+  ['s4_credit',`HYG vs IEF over ${D.params.credit_window} days: ${sgn(c.credit_rel,2)}.`+(c.hy_spread!=null?` FRED HY−10y spread ${num(c.hy_spread,2)} pts (${c.hy_spread_chg>=0?'+':''}${num(c.hy_spread_chg,2)} over the same window).`:'')]];
+ $('strips').innerHTML=S.map(([k,t])=>{const v=c.flags[k];return `<div class="card strip ${v?'on':''}"><h3>${esc(NAMES[k])}</h3><span class="chip ${v?'on':''}">${v?'▲ Flag on':'Clear'}</span><p>${esc(t)}</p></div>`}).join('');
+ const s=D.stats['Risk meter'],b=D.stats['Buy & hold SPY'];
+ const K=[[pct(s.CAGR),`CAGR, meter (SPY ${pct(b.CAGR)})`],[pct(s['Max Drawdown'],0),`Max drawdown (SPY ${pct(b['Max Drawdown'],0)})`],
+  [num(s.Sharpe),`Sharpe vs T-bills (SPY ${num(b.Sharpe)})`],[pct(s.Volatility),`Volatility (SPY ${pct(b.Volatility)})`],[pct(s['Time invested'],0),`Time invested · ${num(s['Switches / yr'],1)} switches/yr`]];
+ $('kpis').innerHTML=K.map(([v,l])=>`<div class="card kpi"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
+}
+
+function charts(){
+ $('s2-sub').textContent=`Under ${pct(D.params.breadth_level,0)} of members above their ${D.params.breadth_ma}-day average, or the share above the ${D.params.breadth_fast_ma}-day average down more than ${Math.round(D.params.breadth_drop*100)} points in ${D.params.breadth_drop_window} days.`;
+ const S=D.series,x=S.dates,cashFlag=S.weight.map(w=>w<0.5?1:0);
+ const s=D.stats['Risk meter'],b=D.stats['Buy & hold SPY'];
+ $('growth-title').textContent=`The meter gave up ${pct(b.CAGR-s.CAGR)} a year to cut the worst drawdown from ${pct(-b['Max Drawdown'],0)} to ${pct(-s['Max Drawdown'],0)}`;
+ $('growth-sub').textContent=`${D.start} to ${D.asof}. Signal at close t, traded at close t+1, ${D.cost_bps} bp per switch, cash earns the 13-week T-bill rate.`;
+ Plotly.react('f-eq',[line(x,S.eq_bench,'Buy & hold SPY',css('--s2')),line(x,S.eq_sma,'10-month SMA',css('--s3')),line(x,S.eq_strategy,'Risk meter',css('--s1'))],
+  base({yaxis:{type:'log',gridcolor:css('--grid'),tickprefix:'$'},shapes:spans(x,cashFlag)}),CFG);
+ Plotly.react('f-dd',[line(x,S.dd_bench,'Buy & hold SPY',css('--s2'),{hovertemplate:'%{y:.1%}'}),line(x,S.dd_strategy,'Risk meter',css('--s1'),{hovertemplate:'%{y:.1%}'})],
+  base({yaxis:{tickformat:'.0%',gridcolor:css('--grid')}}),CFG);
+ Plotly.react('f-s1',[line(x,S.VIX,'VIX',css('--s1'),{line:{width:1.2,color:css('--s1')}}),line(x,S.VIX3M,'VIX3M',css('--s3'),{line:{width:1.2,color:css('--s3')}}),line(x,S.VIX_normal,'VIX 1y median',css('--s2'))],
+  base({yaxis:{type:'log',gridcolor:css('--grid')},shapes:spans(x,S.s1_volatility)}),CFG);
+ Plotly.react('f-s2',[line(x,S.pct_above_200d,'% above 200d',css('--s1'),{hovertemplate:'%{y:.0%}'}),line(x,S.pct_above_50d,'% above 50d',css('--s3'),{line:{width:1,color:css('--s3')},opacity:.55,hovertemplate:'%{y:.0%}'})],
+  base({yaxis:{tickformat:'.0%',range:[0,1],gridcolor:css('--grid')},shapes:[...spans(x,S.s2_breadth),hline(D.params.breadth_level)]}),CFG);
+ Plotly.react('f-s3',[line(x,S.stock_vol_ratio,'Stock vol ÷ normal',css('--s1'),{hovertemplate:'%{y:.2f}×'})],
+  base({yaxis:{gridcolor:css('--grid'),ticksuffix:'×'},shapes:[...spans(x,S.s3_stock_vol),hline(D.params.stock_vol_ratio)]}),CFG);
+ Plotly.react('f-s4',[line(x,S.credit_rel,'HYG − IEF',css('--s1'),{hovertemplate:'%{y:.2%}'})],
+  base({yaxis:{tickformat:'.0%',gridcolor:css('--grid')},shapes:[...spans(x,S.s4_credit),hline(0)]}),CFG);
+ if(D.hy.dates.length){Plotly.react('f-hy',[line(D.hy.dates,D.hy.spread,'HY − 10y',css('--s1'),{hovertemplate:'%{y:.2f} pts'})],base({yaxis:{gridcolor:css('--grid'),ticksuffix:' pts'}}),CFG);
+  $('hy-sub').textContent=`FRED only serves about three years of ICE BofA data for free, so the backtest uses the HYG/IEF ETF pair; this series is a live cross-check (latest ${D.current.hy_spread_date}).`}
+ else $('hy-sub').textContent='FRED was unreachable when this report was built.';
+ const F=D.fwd;
+ Plotly.react('f-fwd',[{x:F.score.map(s=>'Score '+s),y:F.mean_fwd,type:'bar',marker:{color:F.score.map(s=>s>=D.params.cash_threshold?css('--alarm'):css('--s1'))},hovertemplate:'%{y:.2%}<extra></extra>'}],
+  base({hovermode:'closest',yaxis:{tickformat:'.1%',gridcolor:css('--grid'),title:{text:'Mean next-21d return'}},bargap:.45}),CFG);
+}
+
+function table(id,head,rows,cls=()=>''){$(id).innerHTML=`<table><thead><tr>${head.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map((r,i)=>`<tr class="${cls(i)}">${r.map(c=>{const neg=typeof c==='string'&&/^[−-]\d/.test(c);return `<td class="${neg?'neg':''}">${esc(c)}</td>`}).join('')}</tr>`).join('')}</tbody></table>`}
+
+function tables(){
+ const F=D.fwd;
+ table('t-fwd',['Score','Days','Mean 21d','Hit rate','Next-day vol','Worst 21d'],F.score.map((s,i)=>[s,F.days[i],sgn(F.mean_fwd[i]),pct(F.hit_rate[i],0),pct(F.ann_vol_next_day[i],0),sgn(F.worst_fwd[i])]));
+ table('t-ep',['Peak','Trough','Recovered','SPY drawdown','Meter, peak to trough'],D.episodes.map(e=>[e.start,e.trough,e.end===D.asof?'not yet':e.end,sgn(e.bench_dd),sgn(e.strategy_ret)]));
+ const cols=['CAGR','Volatility','Sharpe','Sortino','Max Drawdown','Calmar','Worst Day','Total Return','Time invested','Switches / yr'];
+ const fmt=(k,v)=>v==null?'–':['Sharpe','Sortino','Calmar','Switches / yr'].includes(k)?num(v):k==='Total Return'?sgn(v,0):k==='CAGR'||k==='Max Drawdown'||k==='Worst Day'?sgn(v):pct(v);
+ table('t-stats',['Strategy',...cols],Object.entries(D.stats).map(([n,s])=>[n,...cols.map(k=>fmt(k,s[k]))]),i=>i===0?'hl':'');
+ $('stats-sub').textContent=`Daily data, ${D.start} to ${D.asof}. Sharpe and Sortino are on excess returns over T-bills. Rebalance: ${({D:'daily',W:'weekly',M:'monthly'})[D.freq]}.`;
+ const C=D.calendar;
+ table('t-cal',['Year','Risk meter','Buy & hold SPY','10-month SMA','Meter − SPY'],C.years.map((y,i)=>[String(y)+(i===C.years.length-1?' YTD':''),sgn(C['Risk meter'][i]),sgn(C['Buy & hold SPY'][i]),sgn(C['10-month SMA'][i]),sgn(C['Risk meter'][i]-C['Buy & hold SPY'][i])]));
+ const sc=['CAGR','Volatility','Sharpe','Max Drawdown','Calmar','Time invested','Switches / yr'];
+ table('t-sweep',['Rule','Rebalance',...sc],D.sweep.map(r=>[r.Rule,r.Rebalance,...sc.map(k=>fmt(k,r[k]))]),i=>{const r=D.sweep[i];return r.Rule.includes('≥ '+D.params.cash_threshold)&&r.Rebalance===({D:'Daily',W:'Weekly',M:'Monthly'})[D.freq]?'hl':''});
+}
+
+function notes(){
+ const p=D.params;
+ const N=[
+  `Source idea: a public LinkedIn post describing a four-signal "market risk meter" (score 0–4, stay invested at 2 or less, cash at 3 or 4). The post gives no thresholds, so every number below is an explicit, adjustable choice in <code>risk_meter/signals.py</code>.`,
+  `Rising volatility: VIX and VIX3M each above their ${p.vol_normal_window}-day median and above their ${p.vol_trend_window}-day moving average.`,
+  `Breadth weakening: fewer than ${pct(p.breadth_level,0)} of S&amp;P 500 members above their ${p.breadth_ma}-day average, or the share above the ${p.breadth_fast_ma}-day average falls more than ${pct(p.breadth_drop,0).replace('%','')} points in ${p.breadth_drop_window} days.`,
+  `Single-stock volatility: cross-sectional median of ${p.stock_vol_window}-day realised volatility above ${p.stock_vol_ratio}× its ${p.stock_vol_normal}-day median.`,
+  `Credit stress: HYG under-performs IEF (similar duration) over ${p.credit_window} days, i.e. high-yield yields rising faster than Treasury yields.`,
+  `Execution: score at close t, position changes at close t+1, ${D.cost_bps} bp one-way per switch. Equity leg is SPY total return (adjusted close); cash earns the 13-week T-bill yield (^IRX).`,
+  `Data: Yahoo Finance (SPY, ^VIX, ^VIX3M, HYG, IEF, ^IRX and ${D.n_members} constituent prices), FRED (ICE BofA HY yield, DGS10) and Wikipedia (current S&amp;P 500 list). All free; no API keys.`,
+  `<b>Survivorship bias:</b> breadth and single-stock volatility use today's index members back in time. Firms that were dropped or went bankrupt are missing, which makes past breadth look healthier than it was and probably makes the meter fire later in 2008 than a point-in-time universe would.`,
+  `Start date is set by VIX3M (from 2006) and HYG (from 2007) plus a one-year warm-up. One sample of about 19 years holds only a handful of real bear markets; treat the statistics as indicative.`,
+  `Rebuild: <code>pip install -r requirements.txt</code> then <code>python -m risk_meter.run --refresh</code>. Options: <code>--freq W</code>, <code>--threshold 4</code>, <code>--cost 10</code>.`];
+ $('notes').innerHTML=N.map(n=>`<li>${n}</li>`).join('');
+}
+
+function render(){header();tables();notes();if(window.Plotly)charts()}
+function rerender(){if(D&&window.Plotly)charts()}
+const mo=new MutationObserver(rerender);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',rerender);
+
+async function load(){
+ if(window.RM_DATA){D=window.RM_DATA;render();return}
+ try{const r=await fetch('data.json');const reader=r.body.getReader();let got=0,parts=[];
+  for(;;){const {done,value}=await reader.read();if(done)break;parts.push(value);got+=value.length;$('lede').textContent=`Loading data… ${(got/1024).toFixed(0)} KB`}
+  D=JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));render()}
+ catch(e){$('lede').textContent='Could not load data.json. Open dashboard_standalone.html instead, or rebuild with python -m risk_meter.run.'}
+}
+load();
+}
+</script>
+</body>
+</html>
