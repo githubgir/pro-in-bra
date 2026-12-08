@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/cache/
+/data/
+*.parquet
+!results/*.csv
+.pytest_cache/

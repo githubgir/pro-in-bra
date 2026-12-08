@@ -1,0 +1,4 @@
+,Linear,Nonlinear,Nonlinear minus Linear
+Sparse,0.44 (1.30),0.45 (1.22),0.01 (0.07)
+Nonsparse,1.05*** (3.63),1.16*** (4.25),0.11 (0.76)
+Nonsparse minus Sparse,0.61** (2.22),0.71** (2.54),0.72*** (3.27)

@@ -1,0 +1,6 @@
+,alpha (t)
+Nonsparse over sparse (linear),0.78*** (6.80)
+Nonsparse over sparse (nonlinear),1.29*** (5.88)
+Nonlinear over linear (sparse),-0.05 (-0.52)
+Nonlinear over linear (nonsparse),0.42** (2.20)
+Nonlinear nonsparse over linear sparse,1.37*** (5.19)
