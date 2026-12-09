@@ -45,6 +45,26 @@ It evaluates the 2 × 2 grid in three increasingly realistic settings:
    portfolios (Table 5).
 4. **In long-only form, no complexity ingredient adds significant value in the realistic setting.**
 
+### Feature importance (economic: lost long-short return in bp/month when a feature is muted; nonsparse models with hindsight)
+
+| Feature | NN standard | NN intermediate | NN realistic | Ridge standard | Ridge realistic |
+|---|---:|---:|---:|---:|---:|
+| Short-term reversal (`mom1m`) | 35.7 | 8.0 | 6.8 | 21.5 | −5.1 |
+| Illiquidity (`ill`) | 17.1 | 1.5 | −1.1 | 9.7 | 1.3 |
+| Return volatility (`retvol`) | 14.7 | 0.2 | −3.2 | 8.2 | 0.3 |
+| Share turnover (`turn`) | 15.3 | 9.7 | 8.9 | 22.1 | −1.9 |
+| Turnover volatility (`std_turn`) | 18.5 | 3.6 | 4.9 | 18.7 | 5.0 |
+| Momentum 12-1 (`mom12m`) | 9.3 | 14.8 | 13.5 | 11.8 | 2.8 |
+| Momentum 6m (`mom6m`) | 7.8 | 9.1 | 9.5 | 14.7 | 4.4 |
+| Market cap (`mvel1`) | −2.2 | 2.2 | 2.9 | 2.1 | 0.9 |
+
+As in the paper, short-term reversal and liquidity-type signals dominate in the frictionless
+setting but lose most of their value once microcaps are dropped and costs are charged. Momentum
+and turnover-related characteristics keep their value. One difference: the paper finds market cap
+worth 48 bp/month in the standard setting, while here it adds nothing. A likely cause is the
+missing delisting returns, which matter most for microcaps. Full rankings, including the in-sample
+R²-reduction measure, are in `results/feature_importance_{linear,nonlinear}.csv`.
+
 Full tables are in [`results/results.md`](results/results.md) and as CSVs in `results/`.
 
 ![Cumulative long-short returns](results/cumulative_long_short.png)
