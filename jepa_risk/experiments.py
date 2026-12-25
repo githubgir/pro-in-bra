@@ -105,8 +105,9 @@ def run_one(args):
     out = dict(metrics=rows, tuned=dict(world=world, seed=seed, sample=s.window, lw=s.lw_window, ewma=s.lam,
                                         factor_ewma=s.fewma.lam))
     out["jepa_history"] = np.array(s.nets["jepa"].net.history)
-    if full and world == "structured":
+    if full and world in ("structured", "clustering"):   # clustering: placebo, no true spillover
         out["interpret"] = interpretability(s, oracle_lv, W["EW"])
+    if full and world == "structured":
         out["events"] = event_study(s, seed, W)
     out["seconds"] = time.time() - t0
     return out

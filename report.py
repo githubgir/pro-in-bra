@@ -123,6 +123,23 @@ def fig_latents(I):
     print("macro->market response by seed", r[:, 1, 0].round(2), " market->macro", r[:, 0, 1].round(2))
 
 
+def placebo_spillover(I, P):
+    """Same readout where macro truly leads market (structured) and where it does not (clustering)."""
+    rows = []
+    for name, src in (("structured", I), ("clustering (placebo)", P)):
+        for lbl, a, b in (("macro->market", 1, 0), ("market->macro", 0, 1)):
+            for stat in ("response", "spillover"):
+                v = np.array([i[stat][a, b] for i in src])
+                rows.append(dict(world=name, channel=lbl, readout=stat, mean=v.mean(), median=np.median(v),
+                                 t=v.mean() / (v.std(ddof=1) / np.sqrt(len(v))), positive=(v > 0).mean()))
+    d = np.array([i["response"][1, 0] for i in I]) - np.array([i["response"][1, 0] for i in P])
+    rows.append(dict(world="paired difference", channel="macro->market", readout="response", mean=d.mean(),
+                     median=np.median(d), t=d.mean() / (d.std(ddof=1) / np.sqrt(len(d))), positive=(d > 0).mean()))
+    t = pd.DataFrame(rows)
+    t.round(3).to_csv(OUT / "table_spillover_placebo.csv", index=False)
+    print("\n== spillover placebo\n", t.round(2).to_string(index=False))
+
+
 def fig_predictability(I):
     h = pd.DataFrame([dict(seed=k, **r) for k, i in enumerate(I) for r in i["horizon"]])
     g = h.groupby(["block", "features", "horizon"]).r2.median().unstack()
@@ -224,7 +241,9 @@ if __name__ == "__main__":
         runs = pickle.load(fh)
     main_tables(m)
     fig_overview(m)
-    I = [r["interpret"] for r in runs if "interpret" in r]
+    interp = lambda w: [r["interpret"] for r in runs if "interpret" in r and r["metrics"][0]["world"] == w]
+    I = interp("structured")
+    placebo_spillover(I, interp("clustering"))
     fig_latents(I), fig_predictability(I), state_tables(I), fig_drivers(I)
     fig_events([r["events"] for r in runs if "events" in r])
     print("\ntuned\n", pd.read_csv(OUT / "tuned.csv").groupby("world").agg(lambda s: s.mode()[0]).to_string())

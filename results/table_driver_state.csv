@@ -1,0 +1,6 @@
+method,accuracy,balanced
+Direct NN,0.713,0.398
+Factor-EWMA,0.759,0.642
+Factor-HAR,0.737,0.43
+JEPA,0.69,0.378
+True vols,0.857,0.879
