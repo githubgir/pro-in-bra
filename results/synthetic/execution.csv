@@ -1,0 +1,22 @@
+index_id,schedule,years,gross_bps,se,tcost_bps,net_bps,te_bps
+LARGE,Trade-date close (benchmark),11,0,0,0,0,0
+LARGE,First close after news,11,5.85653,2.05677,2.62103,3.23549,7.11655
+LARGE,Spread: news to trade date,11,3.57886,0.883951,0.721701,2.85716,4.36595
+LARGE,"Half early, half at close",11,2.92826,1.02838,0.945726,1.98254,3.55827
+LARGE,Spread: E-2 to E+2,11,1.00303,0.211245,0.99526,0.00776816,1.13646
+LARGE,Spread: E to E+9,11,2.06217,1.14694,0.826018,1.23615,3.0267
+LARGE,Spread: E+1 to E+20,11,2.78199,1.6141,0.687085,2.0949,4.52915
+SMALL,Trade-date close (benchmark),11,0,0,0,0,0
+SMALL,First close after news,11,-18.5426,7.68478,27.3557,-45.8983,30.2128
+SMALL,Spread: news to trade date,11,-11.5246,3.58871,7.17135,-18.696,17.9246
+SMALL,"Half early, half at close",11,-9.27129,3.84239,9.79418,-19.0655,15.1064
+SMALL,Spread: E-2 to E+2,11,-3.29387,1.08435,10.1569,-13.4508,4.8186
+SMALL,Spread: E to E+9,11,-6.68846,4.34468,8.30024,-14.9887,12.5822
+SMALL,Spread: E+1 to E+20,11,-8.4985,6.04675,6.76623,-15.2647,18.8045
+TECH100,Trade-date close (benchmark),10,0,0,0,0,0
+TECH100,First close after news,10,0.97869,1.21964,4.22581,-3.24712,4.57388
+TECH100,Spread: news to trade date,10,0.775473,0.790296,1.49792,-0.722443,2.41635
+TECH100,"Half early, half at close",10,0.489345,0.60982,1.51195,-1.0226,2.28694
+TECH100,Spread: E-2 to E+2,10,0.281762,0.361693,1.56592,-1.28416,1.17775
+TECH100,Spread: E to E+9,10,-0.96832,0.816482,1.2779,-2.24622,3.67938
+TECH100,Spread: E+1 to E+20,10,-1.8285,1.77536,1.0398,-2.8683,6.50819

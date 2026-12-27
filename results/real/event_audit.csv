@@ -1,0 +1,389 @@
+index_id,date,announce,action,ticker,company,reason,sym,announce_date,trade_date,status,yahoo_name
+SP500,2019-01-02,,add,FRC,First Republic Bank,replacement,FRC,,2018-12-31,no documented announcement date,
+SP500,2019-01-02,,remove,SCG,SCANA,acquired,SCG,,2018-12-31,excluded: acquired,
+SP500,2019-01-18,,add,TFX,Teleflex,replacement,TFX,,2019-01-17,no documented announcement date,Teleflex Incorporated
+SP500,2019-01-18,,remove,PCG,Pacific Gas & Electric Company,bankruptcy,PCG,,2019-01-17,excluded: bankruptcy,PG&E Corporation
+SP500,2019-02-15,,add,ATO,Atmos Energy,replacement,ATO,,2019-02-14,no documented announcement date,Atmos Energy Corporation
+SP500,2019-02-15,,remove,NFX,Newfield Exploration,acquired,NFX,,2019-02-14,excluded: acquired,
+SP500,2019-02-27,,add,WAB,Wabtec,replacement,WAB,,2019-02-26,no documented announcement date,Westinghouse Air Brake Technologies Corporation
+SP500,2019-02-27,,remove,GT,The Goodyear Tire & Rubber Company,acquired,GT,,2019-02-26,excluded: acquired,
+SP500,2019-03-20,2019-03-14,remove,TFCFA,Twenty-First Century Fox (Class A),acquired,TFCFA,2019-03-14,2019-03-19,excluded: acquired,
+SP500,2019-03-20,2019-03-14,remove,TFCF,Twenty-First Century Fox (Class B),acquired,TFCF,2019-03-14,2019-03-19,excluded: acquired,
+SP500,2019-04-02,,add,DOW,Dow,spin-off,DOW,,2019-04-01,excluded: spin-off,
+SP500,2019-04-02,,remove,BHF,Brighthouse Financial,market cap,BHF,,2019-04-01,no documented announcement date,"Brighthouse Financial, Inc."
+SP500,2019-06-03,,add,CTVA,Corteva,spin-off,CTVA,,2019-05-31,excluded: spin-off,"Corteva, Inc."
+SP500,2019-06-03,,remove,FLR,Fluor Corporation,market cap,FLR,,2019-05-31,no documented announcement date,Fluor Corporation
+SP500,2019-06-07,2019-06-03,add,BMS,Bemis,replacement,AMCR,2019-06-03,2019-06-06,"bad match: price history is the acquirer's, not Bemis",Amcor plc
+SP500,2019-06-07,2019-06-03,remove,MAT,Mattel,market cap,MAT,2019-06-03,2019-06-06,used,"Mattel, Inc."
+SP500,2019-07-01,2019-06-24,add,MKTX,MarketAxess,replacement,MKTX,2019-06-24,2019-06-28,under 90 days of prior trading,MarketAxess Holdings Inc.
+SP500,2019-07-01,2019-06-24,remove,LLL,L3 Technologies,acquired,LLL,2019-06-24,2019-06-28,excluded: acquired,
+SP500,2019-07-15,2019-07-09,add,TMUS,T-Mobile US,replacement,TMUS,2019-07-09,2019-07-12,used,"T-Mobile US, Inc."
+SP500,2019-07-15,2019-07-09,remove,RHT,Red Hat,acquired,RHT,2019-07-09,2019-07-12,excluded: acquired,
+SP500,2019-08-09,2019-08-01,add,IEX,IDEX Corporation,market cap,IEX,2019-08-01,2019-08-08,used,IDEX Corporation
+SP500,2019-08-09,2019-08-01,add,LDOS,Leidos,replacement,LDOS,2019-08-01,2019-08-08,used,"Leidos Holdings, Inc."
+SP500,2019-08-09,2019-08-01,remove,FL,Foot Locker,market cap,FL,2019-08-01,2019-08-08,no price history (delisted),
+SP500,2019-08-09,2019-08-01,remove,APC,Anadarko Petroleum,acquired,APC,2019-08-01,2019-08-08,excluded: acquired,
+SP500,2019-09-23,,add,CDW,CDW,replacement,CDW,,2019-09-20,no documented announcement date,CDW Corporation
+SP500,2019-09-23,,remove,TSS,TSYS,acquired,TSS,,2019-09-20,excluded: acquired,
+SP500,2019-09-26,2019-09-20,add,NVR,NVR,replacement,NVR,2019-09-20,2019-09-25,used,"NVR, Inc."
+SP500,2019-09-26,2019-09-20,remove,JEF,Jefferies Financial Group,market cap,JEF,2019-09-20,2019-09-25,used,Jefferies Financial Group Inc.
+SP500,2019-10-03,2019-09-26,add,LVS,Las Vegas Sands,market cap,LVS,2019-09-26,2019-10-02,used,Las Vegas Sands Corp.
+SP500,2019-10-03,2019-09-26,remove,NKTR,Nektar Therapeutics,market cap,NKTR,2019-09-26,2019-10-02,used,Nektar Therapeutics
+SP500,2019-11-21,2019-11-18,add,NOW,ServiceNow,replacement,NOW,2019-11-18,2019-11-20,used,"ServiceNow, Inc."
+SP500,2019-11-21,2019-11-18,remove,CELG,Celgene,acquired,CELG,2019-11-18,2019-11-20,excluded: acquired,
+SP500,2019-12-05,2019-11-27,add,WRB,W. R. Berkley Corporation,replacement,WRB,2019-11-27,2019-12-04,used,W. R. Berkley Corporation
+SP500,2019-12-05,2019-11-27,remove,VIAB,Viacom,acquired,VIAB,2019-11-27,2019-12-04,excluded: acquired,
+SP500,2019-12-09,2019-12-02,add,ODFL,Old Dominion Freight Line,replacement,ODFL,2019-12-02,2019-12-06,used,"Old Dominion Freight Line, Inc."
+SP500,2019-12-09,2019-12-02,remove,STI,SunTrust Banks,acquired,STI,2019-12-02,2019-12-06,excluded: acquired,
+SP500,2019-12-23,2019-12-13,add,STE,Steris,market cap,STE,2019-12-13,2019-12-20,used,STERIS plc
+SP500,2019-12-23,2019-12-13,add,ZBRA,Zebra Technologies,market cap,ZBRA,2019-12-13,2019-12-20,used,Zebra Technologies Corporation
+SP500,2019-12-23,2019-12-13,add,LYV,Live Nation Entertainment,market cap,LYV,2019-12-13,2019-12-20,used,"Live Nation Entertainment, Inc."
+SP500,2019-12-23,2019-12-13,remove,MAC,Macerich,market cap,MAC,2019-12-13,2019-12-20,used,The Macerich Company
+SP500,2019-12-23,2019-12-13,remove,TRIP,TripAdvisor,market cap,TRIP,2019-12-13,2019-12-20,used,"Tripadvisor, Inc."
+SP500,2019-12-23,2019-12-13,remove,AMG,Affiliated Managers Group,market cap,AMG,2019-12-13,2019-12-20,used,"Affiliated Managers Group, Inc."
+SP500,2020-01-28,2020-01-22,add,PAYC,Paycom,replacement,PAYC,2020-01-22,2020-01-27,used,"Paycom Software, Inc."
+SP500,2020-01-28,2020-01-22,remove,WCG,WellCare,acquired,WCG,2020-01-22,2020-01-27,excluded: acquired,
+SP500,2020-03-03,2020-02-27,remove,XEC,Cimarex Energy,acquired,XEC,2020-02-27,2020-03-02,excluded: acquired,
+SP500,2020-04-03,2020-03-31,add,OTIS,Otis Worldwide,spin-off,OTIS,2020-03-31,2020-04-02,excluded: spin-off,
+SP500,2020-04-03,2020-03-31,add,CARR,Carrier,spin-off,CARR,2020-03-31,2020-04-02,excluded: spin-off,
+SP500,2020-04-06,2020-03-31,remove,RTN,Raytheon Company,acquired,RTN,2020-03-31,2020-04-03,excluded: acquired,
+SP500,2020-04-06,2020-03-31,remove,M,Macy's,market cap,M,2020-03-31,2020-04-03,used,"Macy's, Inc."
+SP500,2020-05-12,2020-05-06,add,DXCM,Dexcom,replacement,DXCM,2020-05-06,2020-05-11,used,"DexCom, Inc."
+SP500,2020-05-12,2020-05-06,add,DPZ,Domino's Pizza,market cap,DPZ,2020-05-06,2020-05-11,used,"Domino's Pizza, Inc."
+SP500,2020-05-12,2020-05-06,remove,AGN,Allergan,acquired,AGN,2020-05-06,2020-05-11,excluded: acquired,
+SP500,2020-05-12,2020-05-06,remove,CPRI,Capri Holdings,market cap,CPRI,2020-05-06,2020-05-11,used,Capri Holdings Limited
+SP500,2020-05-22,2020-05-18,add,WST,West Pharmaceutical Services,market cap,WST,2020-05-18,2020-05-21,used,"West Pharmaceutical Services, Inc."
+SP500,2020-05-22,2020-05-18,remove,HP,Helmerich & Payne,market cap,HP,2020-05-18,2020-05-21,used,"Helmerich & Payne, Inc."
+SP500,2020-06-22,2020-06-12,add,TYL,Tyler Technologies,market cap,TYL,2020-06-12,2020-06-19,used,"Tyler Technologies, Inc."
+SP500,2020-06-22,2020-06-12,add,TDY,Teledyne,market cap,TDY,2020-06-12,2020-06-19,used,Teledyne Technologies Incorporated
+SP500,2020-06-22,2020-06-12,add,BIO,Bio-Rad Laboratories,market cap,BIO,2020-06-12,2020-06-19,used,"Bio-Rad Laboratories, Inc."
+SP500,2020-06-22,2020-06-12,remove,JWN,Nordstrom,market cap,JWN,2020-06-12,2020-06-19,no price history (delisted),
+SP500,2020-06-22,2020-06-12,remove,HOG,Harley-Davidson,market cap,HOG,2020-06-12,2020-06-19,used,"Harley-Davidson, Inc."
+SP500,2020-06-22,2020-06-12,remove,ADS,Alliance Data Systems,market cap,BFH,2020-06-12,2020-06-19,used,"Bread Financial Holdings, Inc."
+SP500,2020-09-21,2020-09-04,add,CTLT,Catalent,market cap,CTLT,2020-09-04,2020-09-18,no price history (delisted),
+SP500,2020-09-21,2020-09-04,add,TER,Teradyne,market cap,TER,2020-09-04,2020-09-18,used,"Teradyne, Inc."
+SP500,2020-09-21,2020-09-04,add,ETSY,Etsy,market cap,ETSY,2020-09-04,2020-09-18,used,"Etsy, Inc."
+SP500,2020-09-21,2020-09-04,remove,COTY,Coty,market cap,COTY,2020-09-04,2020-09-18,used,Coty Inc.
+SP500,2020-09-21,2020-09-04,remove,KSS,Kohl's,market cap,KSS,2020-09-04,2020-09-18,used,Kohl's Corporation
+SP500,2020-09-21,2020-09-04,remove,HRB,H&R Block,market cap,HRB,2020-09-04,2020-09-18,used,"H&R Block, Inc."
+SP500,2020-10-07,2020-10-01,add,POOL,Pool Corporation,replacement,POOL,2020-10-01,2020-10-06,used,Pool Corporation
+SP500,2020-10-07,2020-10-01,remove,ETFC,E-Trade,acquired,ETFC,2020-10-01,2020-10-06,excluded: acquired,
+SP500,2020-10-09,2020-10-05,add,VNT,Vontier,spin-off,VNT,2020-10-05,2020-10-08,excluded: spin-off,Vontier Corporation
+SP500,2020-10-12,2020-10-05,remove,NBL,Noble Energy,acquired,NBL,2020-10-05,2020-10-09,excluded: acquired,
+SP500,2020-12-21,2020-12-11,add,TSLA,Tesla,replacement,TSLA,2020-12-11,2020-12-18,used,"Tesla, Inc."
+SP500,2020-12-21,2020-12-11,remove,AIV,Aimco,spin-off,AIV,2020-12-11,2020-12-18,excluded: spin-off,
+SP500,2021-01-07,2020-12-30,add,ENPH,Enphase Energy,replacement,ENPH,2020-12-30,2021-01-06,used,"Enphase Energy, Inc."
+SP500,2021-01-07,2020-12-30,remove,TIF,Tiffany & Co,acquired,TIF,2020-12-30,2021-01-06,excluded: acquired,
+SP500,2021-01-21,2021-01-15,add,TRMB,Trimble,replacement,TRMB,2021-01-15,2021-01-20,used,Trimble Inc.
+SP500,2021-01-21,2021-01-15,remove,CXO,Concho Resources,acquired,CXO,2021-01-15,2021-01-20,excluded: acquired,
+SP500,2021-02-12,2021-02-08,add,MPWR,Monolithic Power Systems,replacement,MPWR,2021-02-08,2021-02-11,used,"Monolithic Power Systems, Inc."
+SP500,2021-02-12,2021-02-08,remove,FTI,TechnipFMC,spin-off,FTI,2021-02-08,2021-02-11,excluded: spin-off,
+SP500,2021-03-22,2021-03-12,add,CZR,Caesars Entertainment,market cap,CZR,2021-03-12,2021-03-19,used,"Caesars Entertainment, Inc."
+SP500,2021-03-22,2021-03-12,add,GNRC,Generac Holdings,market cap,GNRC,2021-03-12,2021-03-19,used,Generac Holdings Inc.
+SP500,2021-03-22,2021-03-12,add,PENN,Penn National Gaming,market cap,PENN,2021-03-12,2021-03-19,used,"PENN Entertainment, Inc."
+SP500,2021-03-22,2021-03-12,add,NXPI,NXP,market cap,NXPI,2021-03-12,2021-03-19,used,NXP Semiconductors N.V.
+SP500,2021-03-22,2021-03-12,remove,VNT,Vontier,market cap,VNT,2021-03-12,2021-03-19,used,Vontier Corporation
+SP500,2021-03-22,2021-03-12,remove,XRX,Xerox,market cap,XRX,2021-03-12,2021-03-19,used,Xerox Holdings Corporation
+SP500,2021-03-22,2021-03-12,remove,SLG,SL Green Realty,market cap,SLG,2021-03-12,2021-03-19,used,SL Green Realty Corp.
+SP500,2021-03-22,2021-03-12,remove,FLS,Flowserve,market cap,FLS,2021-03-12,2021-03-19,used,Flowserve Corporation
+SP500,2021-04-20,2021-04-15,add,PTC,PTC,replacement,PTC,2021-04-15,2021-04-19,used,PTC Inc.
+SP500,2021-04-20,2021-04-15,remove,VAR,Varian Medical Systems,acquired,VAR,2021-04-15,2021-04-19,excluded: acquired,
+SP500,2021-05-14,2021-05-10,add,CRL,Charles River Laboratories,replacement,CRL,2021-05-10,2021-05-13,used,"Charles River Laboratories International, Inc."
+SP500,2021-05-14,2021-05-10,remove,FLIR,FLIR Systems,acquired,FLIR,2021-05-10,2021-05-13,excluded: acquired,
+SP500,2021-06-03,2021-05-27,add,OGN,Organon & Co.,spin-off,OGN,2021-05-27,2021-06-02,excluded: spin-off,Organon & Co
+SP500,2021-06-04,2021-05-27,remove,HFC,HollyFrontier,market cap,DINO,2021-05-27,2021-06-03,bad match: share count predates the HollyFrontier merger,HF Sinclair Corporation
+SP500,2021-07-21,2021-07-15,add,MRNA,Moderna,replacement,MRNA,2021-07-15,2021-07-20,used,"Moderna, Inc."
+SP500,2021-07-21,2021-07-15,remove,ALXN,Alexion Pharmaceuticals,acquired,ALXN,2021-07-15,2021-07-20,excluded: acquired,
+SP500,2021-08-30,2021-08-24,add,TECH,Bio-Techne,replacement,TECH,2021-08-24,2021-08-27,under 90 days of prior trading,Bio-Techne Corp
+SP500,2021-08-30,2021-08-24,remove,MXIM,Maxim Integrated,acquired,MXIM,2021-08-24,2021-08-27,excluded: acquired,
+SP500,2021-09-20,2021-09-03,add,BRO,Brown & Brown,market cap,BRO,2021-09-03,2021-09-17,used,"Brown & Brown, Inc."
+SP500,2021-09-20,2021-09-03,add,CDAY,Ceridian,market cap,DAY,2021-09-03,2021-09-17,no price history (delisted),
+SP500,2021-09-20,2021-09-03,add,MTCH,Match Group,market cap,MTCH,2021-09-03,2021-09-17,used,
+SP500,2021-09-20,2021-09-03,remove,NOV,Nov,market cap,NOV,2021-09-03,2021-09-17,used,NOV Inc.
+SP500,2021-09-20,2021-09-03,remove,UNM,Unum,market cap,UNM,2021-09-03,2021-09-17,used,Unum Group
+SP500,2021-09-20,2021-09-03,remove,PRGO,Perrigo,market cap,PRGO,2021-09-03,2021-09-17,used,Perrigo Company plc
+SP500,2021-12-14,,add,EPAM,EPAM Systems,replacement,EPAM,,2021-12-13,no documented announcement date,"EPAM Systems, Inc."
+SP500,2021-12-14,,remove,KSU,Kansas City Southern,acquired,KSU,,2021-12-13,excluded: acquired,
+SP500,2021-12-20,2021-12-03,add,SBNY,Signature Bank,market cap,SBNY,2021-12-03,2021-12-17,under 90 days of prior trading,Signature Bank
+SP500,2021-12-20,2021-12-03,add,SEDG,SolarEdge,market cap,SEDG,2021-12-03,2021-12-17,used,"SolarEdge Technologies, Inc."
+SP500,2021-12-20,2021-12-03,add,FDS,FactSet,market cap,FDS,2021-12-03,2021-12-17,used,FactSet Research Systems Inc.
+SP500,2021-12-20,2021-12-03,remove,LEG,Leggett & Platt,market cap,LEG,2021-12-03,2021-12-17,under 90 days of prior trading,Leggett & Platt Inc
+SP500,2021-12-20,2021-12-03,remove,HBI,Hanesbrands,market cap,HBI,2021-12-03,2021-12-17,no price history (delisted),
+SP500,2021-12-20,2021-12-03,remove,WU,Western Union,market cap,WU,2021-12-03,2021-12-17,used,The Western Union Company
+SP500,2022-01-10,,add,WTW,Willis Towers Watson,replacement,WTW,,2022-01-07,no documented announcement date,Willis Towers Watson Public Limited Company
+SP500,2022-01-10,,remove,WLTW,Willis Towers Watson,acquired,WLTW,,2022-01-07,excluded: acquired,
+SP500,2022-02-02,2021-05-27,add,CEG,Constellation Energy,spin-off,CEG,2021-05-27,2022-02-01,excluded: spin-off,
+SP500,2022-02-03,2021-05-27,remove,GPS,Gap,market cap,GAP,2021-05-27,2022-02-02,announcement gap outside 2-30 trading days,"The Gap, Inc."
+SP500,2022-02-15,2022-02-10,add,NDSN,Nordson Corporation,replacement,NDSN,2022-02-10,2022-02-14,used,Nordson Corporation
+SP500,2022-02-15,2022-02-10,remove,XLNX,Xilinx,acquired,XLNX,2022-02-10,2022-02-14,excluded: acquired,
+SP500,2022-03-02,2022-02-25,add,MOH,Molina Healthcare,replacement,MOH,2022-02-25,2022-03-01,used,"Molina Healthcare, Inc."
+SP500,2022-03-02,2022-02-25,remove,INFO,IHS Markit,acquired,INFO,2022-02-25,2022-03-01,excluded: acquired,
+SP500,2022-04-04,2022-03-29,add,CPT,Camden Property Trust,replacement,CPT,2022-03-29,2022-04-01,used,Camden Property Trust
+SP500,2022-04-04,2022-03-29,remove,PBCT,People's United Financial,acquired,PBCT,2022-03-29,2022-04-01,excluded: acquired,
+SP500,2022-04-11,2022-04-07,add,WBD,Warner Bros. Discovery,replacement,WBD,2022-04-07,2022-04-08,announcement gap outside 2-30 trading days,Warner Bros. Discovery Inc
+SP500,2022-04-11,2022-04-07,remove,DISCA,"Discovery, Inc.",acquired,DISCA,2022-04-07,2022-04-08,excluded: acquired,
+SP500,2022-04-11,2022-04-07,remove,DISCK,"Discovery, Inc.",acquired,DISCK,2022-04-07,2022-04-08,excluded: acquired,
+SP500,2022-06-08,2022-06-03,add,VICI,Vici Properties,replacement,VICI,2022-06-03,2022-06-07,used,VICI Properties Inc.
+SP500,2022-06-08,2022-06-03,remove,CERN,Cerner,acquired,CERN,2022-06-03,2022-06-07,excluded: acquired,
+SP500,2022-06-21,2022-06-03,add,ON,ON Semiconductor,market cap,ON,2022-06-03,2022-06-17,used,ON Semiconductor Corporation
+SP500,2022-06-21,2022-06-03,add,KDP,Keurig Dr Pepper,market cap,KDP,2022-06-03,2022-06-17,used,Keurig Dr Pepper Inc.
+SP500,2022-06-21,2022-06-03,remove,IPGP,IPG Photonics,market cap,IPGP,2022-06-03,2022-06-17,used,IPG Photonics Corporation
+SP500,2022-06-21,2022-06-03,remove,UA,Under Armour (Class C),market cap,UA,2022-06-03,2022-06-17,used,"Under Armour, Inc."
+SP500,2022-06-21,2022-06-03,remove,UAA,Under Armour (Class A),market cap,UAA,2022-06-03,2022-06-17,used,"Under Armour, Inc."
+SP500,2022-09-19,2022-09-02,add,INVH,Invitation Homes,market cap,INVH,2022-09-02,2022-09-16,used,Invitation Homes Inc.
+SP500,2022-09-19,2022-09-02,add,CSGP,CoStar Group,market cap,CSGP,2022-09-02,2022-09-16,used,"CoStar Group, Inc."
+SP500,2022-09-19,2022-09-02,remove,PENN,Penn Entertainment,market cap,PENN,2022-09-02,2022-09-16,used,"PENN Entertainment, Inc."
+SP500,2022-09-19,2022-09-02,remove,PVH,PVH,market cap,PVH,2022-09-02,2022-09-16,used,PVH Corp.
+SP500,2022-10-03,2022-09-23,add,EQT,EQT Corporation,replacement,EQT,2022-09-23,2022-09-30,used,EQT Corporation
+SP500,2022-10-03,2022-09-23,add,PCG,PG&E,replacement,PCG,2022-09-23,2022-09-30,used,PG&E Corporation
+SP500,2022-10-03,2022-09-23,remove,DRE,Duke Realty,acquired,DRE,2022-09-23,2022-09-30,excluded: acquired,
+SP500,2022-10-03,2022-09-23,remove,CTXS,Citrix Systems,acquired,CTXS,2022-09-23,2022-09-30,excluded: acquired,
+SP500,2022-10-12,2022-10-06,add,TRGP,Targa Resources,replacement,TRGP,2022-10-06,2022-10-11,used,Targa Resources Corp.
+SP500,2022-10-12,2022-10-06,remove,NLSN,Nielsen Holdings,acquired,NLSN,2022-10-06,2022-10-11,excluded: acquired,
+SP500,2022-11-01,2022-10-27,add,ACGL,Arch Capital Group,replacement,ACGL,2022-10-27,2022-10-31,used,Arch Capital Group Ltd.
+SP500,2022-11-01,2022-10-27,remove,TWTR,Twitter,acquired,TWTR,2022-10-27,2022-10-31,excluded: acquired,
+SP500,2022-12-15,2022-12-12,add,MBC,MasterBrand,spin-off,MBC,2022-12-12,2022-12-14,excluded: spin-off,"MasterBrand, Inc."
+SP500,2022-12-19,2022-12-12,add,FSLR,First Solar,market cap,FSLR,2022-12-12,2022-12-16,used,"First Solar, Inc."
+SP500,2022-12-19,2022-12-12,remove,FBIN,Fortune Brands Innovations,market cap,FBIN,2022-12-12,2022-12-16,used,"Fortune Brands Innovations, Inc."
+SP500,2022-12-19,2022-12-12,remove,MBC,MasterBrand,market cap,MBC,2022-12-12,2022-12-16,under 90 days of prior trading,"MasterBrand, Inc."
+SP500,2022-12-22,2022-12-19,add,STLD,Steel Dynamics,replacement,STLD,2022-12-19,2022-12-21,used,"Steel Dynamics, Inc."
+SP500,2022-12-22,2022-12-19,remove,ABMD,Abiomed,acquired,ABMD,2022-12-19,2022-12-21,excluded: acquired,
+SP500,2023-01-04,2022-12-28,add,GEHC,GE HealthCare,spin-off,GEHC,2022-12-28,2023-01-03,excluded: spin-off,
+SP500,2023-01-05,2022-12-28,remove,VNO,Vornado Realty Trust,market cap,VNO,2022-12-28,2023-01-04,used,Vornado Realty Trust
+SP500,2023-03-15,2023-03-10,add,PODD,Insulet,replacement,PODD,2023-03-10,2023-03-14,used,Insulet Corporation
+SP500,2023-03-15,2023-03-13,add,BG,Bunge Global,replacement,BG,2023-03-13,2023-03-14,announcement gap outside 2-30 trading days,Bunge Global SA
+SP500,2023-03-15,2023-03-10,remove,SIVB,SVB Financial Group,bankruptcy,SIVB,2023-03-10,2023-03-14,excluded: bankruptcy,
+SP500,2023-03-15,2023-03-13,remove,SBNY,Signature Bank,bankruptcy,SBNY,2023-03-13,2023-03-14,excluded: bankruptcy,Signature Bank
+SP500,2023-03-20,2023-03-03,add,FICO,Fair Isaac,market cap,FICO,2023-03-03,2023-03-17,used,Fair Isaac Corporation
+SP500,2023-03-20,2023-03-03,remove,LUMN,Lumen Technologies,market cap,LUMN,2023-03-03,2023-03-17,used,"Lumen Technologies, Inc."
+SP500,2023-05-04,2023-05-01,add,AXON,Axon Enterprise,replacement,AXON,2023-05-01,2023-05-03,used,"Axon Enterprise, Inc."
+SP500,2023-05-04,2023-05-01,remove,FRC,First Republic Bank,bankruptcy,FRC,2023-05-01,2023-05-03,excluded: bankruptcy,
+SP500,2023-06-20,2023-06-02,add,PANW,Palo Alto Networks,market cap,PANW,2023-06-02,2023-06-16,used,"Palo Alto Networks, Inc."
+SP500,2023-06-20,2023-06-02,remove,DISH,Dish Network,market cap,DISH,2023-06-02,2023-06-16,no price history (delisted),
+SP500,2023-08-25,2023-08-21,add,KVUE,Kenvue,replacement,KVUE,2023-08-21,2023-08-24,under 90 days of prior trading,Kenvue Inc
+SP500,2023-08-25,2023-08-21,remove,AAP,Advance Auto Parts,acquired,AAP,2023-08-21,2023-08-24,excluded: acquired,
+SP500,2023-09-18,2023-09-01,add,ABNB,Airbnb,market cap,ABNB,2023-09-01,2023-09-15,used,"Airbnb, Inc."
+SP500,2023-09-18,2023-09-01,add,BX,Blackstone,market cap,BX,2023-09-01,2023-09-15,used,Blackstone Inc.
+SP500,2023-09-18,2023-09-01,remove,NWL,Newell Brands,market cap,NWL,2023-09-01,2023-09-15,used,Newell Brands Inc.
+SP500,2023-09-18,2023-09-01,remove,LNC,Lincoln National Corporation,market cap,LNC,2023-09-01,2023-09-15,used,Lincoln National Corporation
+SP500,2023-10-02,2023-09-28,add,VLTO,Veralto,spin-off,VLTO,2023-09-28,2023-09-29,excluded: spin-off,
+SP500,2023-10-03,2023-09-28,remove,DXC,DXC Technology,market cap,DXC,2023-09-28,2023-10-02,used,DXC Technology Company
+SP500,2023-10-18,2023-10-13,add,LULU,Lululemon Athletica,replacement,LULU,2023-10-13,2023-10-17,used,lululemon athletica inc.
+SP500,2023-10-18,2023-10-13,add,HUBB,Hubbell,market cap,HUBB,2023-10-13,2023-10-17,used,Hubbell Incorporated
+SP500,2023-10-18,2023-10-13,remove,ATVI,Activision Blizzard,acquired,ATVI,2023-10-13,2023-10-17,excluded: acquired,
+SP500,2023-10-18,2023-10-13,remove,OGN,Organon & Co.,market cap,OGN,2023-10-13,2023-10-17,under 90 days of prior trading,Organon & Co
+SP500,2023-12-18,2023-12-01,add,UBER,Uber,market cap,UBER,2023-12-01,2023-12-15,used,"Uber Technologies, Inc."
+SP500,2023-12-18,2023-12-01,add,JBL,Jabil,market cap,JBL,2023-12-01,2023-12-15,used,Jabil Inc.
+SP500,2023-12-18,2023-12-01,add,BLDR,Builders FirstSource,market cap,BLDR,2023-12-01,2023-12-15,used,"Builders FirstSource, Inc."
+SP500,2023-12-18,2023-12-01,remove,SEE,Sealed Air,market cap,SEE,2023-12-01,2023-12-15,no price history (delisted),
+SP500,2023-12-18,2023-12-01,remove,ALK,Alaska Air Group,market cap,ALK,2023-12-01,2023-12-15,used,"Alaska Air Group, Inc."
+SP500,2023-12-18,2023-12-01,remove,SEDG,SolarEdge,market cap,SEDG,2023-12-01,2023-12-15,used,"SolarEdge Technologies, Inc."
+SP500,2024-03-18,2024-03-01,add,DECK,Deckers Brands,market cap,DECK,2024-03-01,2024-03-15,used,Deckers Outdoor Corporation
+SP500,2024-03-18,2024-03-01,add,SMCI,Supermicro,market cap,SMCI,2024-03-01,2024-03-15,used (name differs: check),"Super Micro Computer, Inc."
+SP500,2024-03-18,2024-03-01,remove,ZION,Zions Bancorporation,market cap,ZION,2024-03-01,2024-03-15,used,"Zions Bancorporation, National Association"
+SP500,2024-03-18,2024-03-01,remove,WHR,Whirlpool Corporation,market cap,WHR,2024-03-01,2024-03-15,used,Whirlpool Corporation
+SP500,2024-04-01,2024-03-27,add,SOLV,Solventum,spin-off,SOLV,2024-03-27,2024-03-28,excluded: spin-off,
+SP500,2024-04-02,2024-03-27,add,GEV,GE Vernova,spin-off,GEV,2024-03-27,2024-04-01,excluded: spin-off,
+SP500,2024-04-03,2024-03-27,remove,VFC,VF Corporation,market cap,VFC,2024-03-27,2024-04-02,used,V.F. Corporation
+SP500,2024-04-03,2024-03-27,remove,XRAY,Dentsply Sirona,market cap,XRAY,2024-03-27,2024-04-02,used,DENTSPLY SIRONA Inc.
+SP500,2024-05-08,2024-05-03,add,VST,Vistra,replacement,VST,2024-05-03,2024-05-07,used,Vistra Corp.
+SP500,2024-05-08,2024-05-03,remove,PXD,Pioneer Natural Resources,acquired,PXD,2024-05-03,2024-05-07,excluded: acquired,
+SP500,2024-06-24,2024-06-07,add,GDDY,GoDaddy,market cap,GDDY,2024-06-07,2024-06-21,used,GoDaddy Inc.
+SP500,2024-06-24,2024-06-07,add,CRWD,CrowdStrike,market cap,CRWD,2024-06-07,2024-06-21,used,"CrowdStrike Holdings, Inc."
+SP500,2024-06-24,2024-06-07,add,KKR,KKR,market cap,KKR,2024-06-07,2024-06-21,used,KKR & Co. Inc.
+SP500,2024-06-24,2024-06-07,remove,ILMN,"Illumina, Inc.",market cap,ILMN,2024-06-07,2024-06-21,used,"Illumina, Inc."
+SP500,2024-06-24,2024-06-07,remove,CMA,Comerica,market cap,CMA,2024-06-07,2024-06-21,no price history (delisted),
+SP500,2024-06-24,2024-06-07,remove,RHI,Robert Half,market cap,RHI,2024-06-07,2024-06-21,used,Robert Half Inc.
+SP500,2024-09-23,2024-09-06,add,ERIE,Erie Indemnity,market cap,ERIE,2024-09-06,2024-09-20,used,Erie Indemnity Company
+SP500,2024-09-23,2024-09-06,add,DELL,Dell Technologies,market cap,DELL,2024-09-06,2024-09-20,used,Dell Technologies Inc.
+SP500,2024-09-23,2024-09-06,add,PLTR,Palantir Technologies,market cap,PLTR,2024-09-06,2024-09-20,used,Palantir Technologies Inc.
+SP500,2024-09-23,2024-09-06,remove,BIO,Bio-Rad Laboratories,market cap,BIO,2024-09-06,2024-09-20,used,"Bio-Rad Laboratories, Inc."
+SP500,2024-09-23,2024-09-06,remove,ETSY,Etsy,market cap,ETSY,2024-09-06,2024-09-20,used,"Etsy, Inc."
+SP500,2024-09-23,2024-09-06,remove,AAL,American Airlines Group,market cap,AAL,2024-09-06,2024-09-20,used,American Airlines Group Inc.
+SP500,2024-09-30,2024-09-24,add,AMTM,Amentum,spin-off,AMTM,2024-09-24,2024-09-27,excluded: spin-off,"Amentum Holdings, Inc."
+SP500,2024-10-01,2024-09-24,remove,BBWI,"Bath & Body Works, Inc.",market cap,BBWI,2024-09-24,2024-09-30,used,"Bath & Body Works, Inc."
+SP500,2024-11-26,2024-11-21,add,TPL,Texas Pacific Land Corporation,replacement,TPL,2024-11-21,2024-11-25,used,Texas Pacific Land Corporation
+SP500,2024-11-26,2024-11-21,remove,MRO,Marathon Oil,acquired,MRO,2024-11-21,2024-11-25,excluded: acquired,
+SP500,2024-12-23,2024-12-06,add,APO,Apollo Global Management,market cap,APO,2024-12-06,2024-12-20,used,"Apollo Global Management, Inc."
+SP500,2024-12-23,2024-12-06,add,WDAY,"Workday, Inc.",market cap,WDAY,2024-12-06,2024-12-20,used,"Workday, Inc."
+SP500,2024-12-23,2024-12-18,add,LII,Lennox International,replacement,LII,2024-12-18,2024-12-20,used,Lennox International Inc.
+SP500,2024-12-23,2024-12-06,remove,QRVO,Qorvo,market cap,QRVO,2024-12-06,2024-12-20,under 90 days of prior trading,"Qorvo, Inc."
+SP500,2024-12-23,2024-12-06,remove,AMTM,Amentum,market cap,AMTM,2024-12-06,2024-12-20,under 90 days of prior trading,"Amentum Holdings, Inc."
+SP500,2024-12-23,2024-12-18,remove,CTLT,Catalent,acquired,CTLT,2024-12-18,2024-12-20,excluded: acquired,
+SP500,2025-03-24,2025-03-07,add,EXE,Expand Energy,market cap,EXE,2025-03-07,2025-03-21,used,Expand Energy Corporation
+SP500,2025-03-24,2025-03-07,add,WSM,"Williams-Sonoma, Inc.",market cap,WSM,2025-03-07,2025-03-21,used,"Williams-Sonoma, Inc."
+SP500,2025-03-24,2025-03-07,add,TKO,TKO Group Holdings,market cap,TKO,2025-03-07,2025-03-21,used,"TKO Group Holdings, Inc."
+SP500,2025-03-24,2025-03-07,add,DASH,DoorDash,market cap,DASH,2025-03-07,2025-03-21,used,"DoorDash, Inc."
+SP500,2025-03-24,2025-03-07,remove,FMC,FMC Corporation,market cap,FMC,2025-03-07,2025-03-21,used,FMC Corporation
+SP500,2025-03-24,2025-03-07,remove,CE,Celanese,market cap,CE,2025-03-07,2025-03-21,used,Celanese Corporation
+SP500,2025-03-24,2025-03-07,remove,TFX,Teleflex,market cap,TFX,2025-03-07,2025-03-21,used,Teleflex Incorporated
+SP500,2025-03-24,2025-03-07,remove,BWA,BorgWarner,market cap,BWA,2025-03-07,2025-03-21,used,BorgWarner Inc.
+SP500,2025-05-19,2025-05-12,add,COIN,Coinbase,replacement,COIN,2025-05-12,2025-05-16,used,"Coinbase Global, Inc."
+SP500,2025-05-19,2025-05-12,remove,DFS,Discover Financial,acquired,DFS,2025-05-12,2025-05-16,excluded: acquired,
+SP500,2025-07-09,2025-07-02,add,DDOG,Datadog,replacement,DDOG,2025-07-02,2025-07-08,used,"Datadog, Inc."
+SP500,2025-07-09,2025-07-02,remove,JNPR,Juniper Networks,acquired,JNPR,2025-07-02,2025-07-08,excluded: acquired,
+SP500,2025-07-18,2025-07-14,add,TTD,The Trade Desk,replacement,TTD,2025-07-14,2025-07-17,used,"The Trade Desk, Inc."
+SP500,2025-07-18,2025-07-14,remove,ANSS,Ansys,acquired,ANSS,2025-07-14,2025-07-17,excluded: acquired,Leverage Shares 1X Short Anthropic Daily ETF
+SP500,2025-07-23,2025-07-18,add,XYZ,"Block, Inc.",replacement,XYZ,2025-07-18,2025-07-22,used,"Block, Inc."
+SP500,2025-07-23,2025-07-18,remove,HES,Hess Corporation,acquired,HES,2025-07-18,2025-07-22,excluded: acquired,
+SP500,2025-08-28,2025-08-25,add,IBKR,Interactive Brokers,replacement,IBKR,2025-08-25,2025-08-27,used,"Interactive Brokers Group, Inc."
+SP500,2025-08-28,2025-08-25,remove,WBA,Walgreens Boots Alliance,acquired,WBA,2025-08-25,2025-08-27,excluded: acquired,
+SP500,2025-09-22,2025-09-05,add,APP,AppLovin,market cap,APP,2025-09-05,2025-09-19,used,AppLovin Corporation
+SP500,2025-09-22,2025-09-05,add,HOOD,Robinhood Markets,market cap,HOOD,2025-09-05,2025-09-19,used,"Robinhood Markets, Inc."
+SP500,2025-09-22,2025-09-05,add,EME,Emcor,market cap,EME,2025-09-05,2025-09-19,used,"EMCOR Group, Inc."
+SP500,2025-09-22,2025-09-05,remove,MKTX,MarketAxess,market cap,MKTX,2025-09-05,2025-09-19,under 90 days of prior trading,MarketAxess Holdings Inc.
+SP500,2025-09-22,2025-09-05,remove,CZR,Caesars Entertainment,market cap,CZR,2025-09-05,2025-09-19,used,"Caesars Entertainment, Inc."
+SP500,2025-09-22,2025-09-05,remove,ENPH,Enphase Energy,market cap,ENPH,2025-09-05,2025-09-19,used,"Enphase Energy, Inc."
+SP500,2025-10-30,2025-10-27,add,SOLS,Solstice Advanced Materials,spin-off,SOLS,2025-10-27,2025-10-29,excluded: spin-off,"Solstice Advanced Materials, Inc."
+SP500,2025-10-31,2025-10-27,remove,KMX,CarMax,market cap,KMX,2025-10-27,2025-10-30,used,"CarMax, Inc."
+SP500,2025-11-03,2025-10-27,add,Q,Qnity Electronics,spin-off,Q,2025-10-27,2025-10-31,excluded: spin-off,
+SP500,2025-11-04,2025-10-27,remove,EMN,Eastman Chemical Co.,market cap,EMN,2025-10-27,2025-11-03,used,Eastman Chemical Company
+SP500,2025-11-28,2025-11-24,add,SNDK,Sandisk,replacement,SNDK,2025-11-24,2025-11-26,used,Sandisk Corporation
+SP500,2025-11-28,2025-11-24,remove,IPG,Interpublic Group,acquired,IPG,2025-11-24,2025-11-26,excluded: acquired,
+SP500,2025-12-11,2025-12-08,add,ARES,Ares Management,replacement,ARES,2025-12-08,2025-12-10,used,Ares Management Corporation
+SP500,2025-12-11,2025-12-08,remove,K,Kellanova,acquired,K,2025-12-08,2025-12-10,excluded: acquired,
+SP500,2025-12-22,2025-12-05,add,FIX,Comfort Systems USA,market cap,FIX,2025-12-05,2025-12-19,used,"Comfort Systems USA, Inc."
+SP500,2025-12-22,2025-12-05,add,CVNA,Carvana,market cap,CVNA,2025-12-05,2025-12-19,used,Carvana Co.
+SP500,2025-12-22,2025-12-05,add,CRH,CRH,market cap,CRH,2025-12-05,2025-12-19,used,CRH plc
+SP500,2025-12-22,2025-12-05,remove,MHK,Mohawk Industries,market cap,MHK,2025-12-05,2025-12-19,used,"Mohawk Industries, Inc."
+SP500,2025-12-22,2025-12-05,remove,SOLS,Solstice Advanced Materials,market cap,SOLS,2025-12-05,2025-12-19,under 90 days of prior trading,"Solstice Advanced Materials, Inc."
+SP500,2025-12-22,2025-12-05,remove,LKQ,LKQ Corporation,market cap,LKQ,2025-12-05,2025-12-19,used,LKQ Corporation
+SP500,2026-02-09,2026-02-04,add,CIEN,Ciena,replacement,CIEN,2026-02-04,2026-02-06,used,Ciena Corporation
+SP500,2026-02-09,2026-02-04,remove,DAY,Dayforce,acquired,DAY,2026-02-04,2026-02-06,excluded: acquired,
+SP500,2026-03-23,2026-03-06,add,SATS,EchoStar,market cap,ECHO,2026-03-06,2026-03-20,bad match: share count belongs to an earlier ECHO,EchoStar Corporation
+SP500,2026-03-23,2026-03-06,add,COHR,Coherent Corp.,market cap,COHR,2026-03-06,2026-03-20,used,Coherent Corp.
+SP500,2026-03-23,2026-03-06,add,LITE,Lumentum,market cap,LITE,2026-03-06,2026-03-20,used,Lumentum Holdings Inc.
+SP500,2026-03-23,2026-03-06,add,VRT,Vertiv,market cap,VRT,2026-03-06,2026-03-20,used,Vertiv Holdings Co
+SP500,2026-03-23,2026-03-06,remove,PAYC,Paycom,market cap,PAYC,2026-03-06,2026-03-20,used,"Paycom Software, Inc."
+SP500,2026-03-23,2026-03-06,remove,LW,Lamb Weston,market cap,LW,2026-03-06,2026-03-20,used,"Lamb Weston Holdings, Inc."
+SP500,2026-03-23,2026-03-06,remove,MOH,Molina Healthcare,market cap,MOH,2026-03-06,2026-03-20,used,"Molina Healthcare, Inc."
+SP500,2026-03-23,2026-03-06,remove,MTCH,Match Group,market cap,MTCH,2026-03-06,2026-03-20,used,
+SP500,2026-04-09,2026-04-06,add,CASY,Casey's,replacement,CASY,2026-04-06,2026-04-08,used,"Casey's General Stores, Inc."
+SP500,2026-04-09,2026-04-06,remove,HOLX,Hologic,acquired,HOLX,2026-04-06,2026-04-08,excluded: acquired,
+SP500,2026-05-07,2026-04-30,add,VEEV,Veeva Systems,replacement,VEEV,2026-04-30,2026-05-06,used,Veeva Systems Inc.
+SP500,2026-05-07,2026-04-30,remove,CTRA,Coterra Energy,acquired,CTRA,2026-04-30,2026-05-06,excluded: acquired,
+SP500,2026-06-01,2026-05-27,add,FDXF,FedEx Freight,spin-off,FDXF,2026-05-27,2026-05-29,excluded: spin-off,
+SP500,2026-06-02,2026-05-27,remove,EPAM,EPAM Systems,market cap,EPAM,2026-05-27,2026-06-01,used,"EPAM Systems, Inc."
+SP500,2026-06-22,2026-06-05,add,FLEX,Flex Ltd.,market cap,FLEX,2026-06-05,2026-06-18,used,Flex Ltd.
+SP500,2026-06-22,2026-06-05,add,MRVL,Marvell Technology,market cap,MRVL,2026-06-05,2026-06-18,used,"Marvell Technology, Inc."
+SP500,2026-06-22,2026-06-05,remove,CPB,Campbell's,market cap,CPB,2026-06-05,2026-06-18,used,The Campbell's Company
+SP500,2026-06-22,2026-06-05,remove,POOL,Pool Corporation,market cap,POOL,2026-06-05,2026-06-18,used,Pool Corporation
+SP500,2026-06-29,2026-06-23,add,HONA,Honeywell Aerospace,spin-off,HONA,2026-06-23,2026-06-26,excluded: spin-off,
+SP500,2026-06-30,2026-06-23,remove,CAG,Conagra Brands,market cap,CAG,2026-06-23,2026-06-29,used,"Conagra Brands, Inc."
+SP500,2026-08-05,2026-07-31,add,FERG,Ferguson Enterprises,replacement,FERG,2026-07-31,2026-08-04,used,Ferguson Enterprises Inc.
+SP500,2026-08-05,2026-07-31,remove,EA,Electronic Arts,acquired,EA,2026-07-31,2026-08-04,excluded: acquired,
+SP500,2026-08-18,2026-08-13,add,RDDT,Reddit,replacement,RDDT,2026-08-13,2026-08-17,used,"Reddit, Inc."
+SP500,2026-08-18,2026-08-13,remove,AVB,AvalonBay Communities,acquired,AVB,2026-08-13,2026-08-17,excluded: acquired,
+SP500,2026-09-21,2026-09-04,add,BE,Bloom Energy,market cap,BE,2026-09-04,2026-09-18,used,Bloom Energy Corporation
+SP500,2026-09-21,2026-09-04,add,P,Everpure,market cap,P,2026-09-04,2026-09-18,used,"Everpure, Inc."
+SP500,2026-09-21,2026-09-04,add,ILMN,"Illumina, Inc.",market cap,ILMN,2026-09-04,2026-09-18,used,"Illumina, Inc."
+SP500,2026-09-21,2026-09-04,remove,TAP,Molson Coors,market cap,TAP,2026-09-04,2026-09-18,used,Molson Coors Beverage Company
+SP500,2026-09-21,2026-09-04,remove,TTD,The Trade Desk,market cap,TTD,2026-09-04,2026-09-18,used,"The Trade Desk, Inc."
+SP500,2026-09-21,2026-09-04,remove,BLDR,Builders FirstSource,market cap,BLDR,2026-09-04,2026-09-18,used,"Builders FirstSource, Inc."
+SP500,2026-10-01,2026-10-01,add,VYLR,Vylor,spin-off,VYLR,2026-10-01,2026-09-30,excluded: spin-off,
+SP500,2026-10-06,2026-10-01,add,TWLO,Twilio,replacement,TWLO,2026-10-01,2026-10-05,used,Twilio Inc.
+SP500,2026-10-06,2026-10-01,remove,WBD,Warner Bros. Discovery,acquired,WBD,2026-10-01,2026-10-05,excluded: acquired,Warner Bros. Discovery Inc
+SP500,2026-10-06,2026-10-01,remove,CTVA,Corteva,market cap,CTVA,2026-10-01,2026-10-05,used,"Corteva, Inc."
+SP500,2026-11-04,2026-10-30,add,OKTA,"Okta, Inc.",replacement,OKTA,2026-10-30,2026-11-03,used,"Okta, Inc."
+SP500,2026-11-04,2026-10-30,remove,KVUE,Kenvue,acquired,KVUE,2026-10-30,2026-11-03,excluded: acquired,Kenvue Inc
+SP500,2026-12-02,2026-11-23,add,SN,SharkNinja,replacement,SN,2026-11-23,2026-12-01,used,"SharkNinja, Inc."
+SP500,2026-12-02,2026-11-23,remove,AES,AES Corporation,acquired,AES,2026-11-23,2026-12-01,excluded: acquired,
+SP500,2026-12-04,2026-12-01,add,RKT,Rocket Companies,replacement,RKT,2026-12-01,2026-12-03,used,"Rocket Companies, Inc."
+SP500,2026-12-04,2026-12-01,remove,TECH,Bio-Techne,acquired,TECH,2026-12-01,2026-12-03,excluded: acquired,Bio-Techne Corp
+SP500,2026-12-21,2026-12-04,add,LNG,Cheniere Energy,market cap,LNG,2026-12-04,2026-12-18,used,"Cheniere Energy, Inc."
+SP500,2026-12-21,2026-12-04,add,ROIV,Roivant Sciences,market cap,ROIV,2026-12-04,2026-12-18,used,Roivant Sciences Ltd.
+SP500,2026-12-21,2026-12-04,remove,ARE,Alexandria Real Estate Equities,market cap,ARE,2026-12-04,2026-12-18,used,"Alexandria Real Estate Equities, Inc."
+SP500,2026-12-21,2026-12-04,remove,MOS,Mosaic,market cap,MOS,2026-12-04,2026-12-18,used,The Mosaic Company
+NDX100,2025-12-22,2025-12-12,add,ALNY,Alnylam Pharmaceuticals,annual reconstitution,ALNY,2025-12-12,2025-12-19,used,"Alnylam Pharmaceuticals, Inc."
+NDX100,2025-12-22,2025-12-12,remove,BIIB,Biogen,annual reconstitution,BIIB,2025-12-12,2025-12-19,used,Biogen Inc.
+NDX100,2025-12-22,2025-12-12,add,FER,Ferrovial SE,annual reconstitution,FER,2025-12-12,2025-12-19,used,Ferrovial N.V.
+NDX100,2025-12-22,2025-12-12,remove,CDW,CDW Corporation,annual reconstitution,CDW,2025-12-12,2025-12-19,used,CDW Corporation
+NDX100,2025-12-22,2025-12-12,add,INSM,Insmed Incorporated,annual reconstitution,INSM,2025-12-12,2025-12-19,used,Insmed Incorporated
+NDX100,2025-12-22,2025-12-12,remove,GFS,GlobalFoundries,annual reconstitution,GFS,2025-12-12,2025-12-19,used,GLOBALFOUNDRIES Inc.
+NDX100,2025-12-22,2025-12-12,add,MPWR,Monolithic Power Systems,annual reconstitution,MPWR,2025-12-12,2025-12-19,used,"Monolithic Power Systems, Inc."
+NDX100,2025-12-22,2025-12-12,remove,LULU,Lululemon Athletica,annual reconstitution,LULU,2025-12-12,2025-12-19,used,lululemon athletica inc.
+NDX100,2025-12-22,2025-12-12,add,STX,Seagate Technology Holdings,annual reconstitution,STX,2025-12-12,2025-12-19,used,Seagate Technology Holdings plc
+NDX100,2025-12-22,2025-12-12,remove,ON,ON Semiconductor,annual reconstitution,ON,2025-12-12,2025-12-19,used,ON Semiconductor Corporation
+NDX100,2025-12-22,2025-12-12,add,WDC,Western Digital,annual reconstitution,WDC,2025-12-12,2025-12-19,used,Western Digital Corporation
+NDX100,2025-12-22,2025-12-12,remove,TTD,Trade Desk (The),annual reconstitution,TTD,2025-12-12,2025-12-19,used,"The Trade Desk, Inc."
+NDX100,2024-12-23,2024-12-13,add,PLTR,Palantir Technologies,annual reconstitution,PLTR,2024-12-13,2024-12-20,used,Palantir Technologies Inc.
+NDX100,2024-12-23,2024-12-13,remove,ILMN,Ilumina,annual reconstitution,ILMN,2024-12-13,2024-12-20,used (name differs: check),"Illumina, Inc."
+NDX100,2024-12-23,2024-12-13,add,MSTR,MicroStrategy,annual reconstitution,MSTR,2024-12-13,2024-12-20,used (name differs: check),Strategy Inc
+NDX100,2024-12-23,2024-12-13,remove,MRNA,Moderna,annual reconstitution,MRNA,2024-12-13,2024-12-20,used,"Moderna, Inc."
+NDX100,2024-12-23,2024-12-13,add,AXON,Axon Enterprise,annual reconstitution,AXON,2024-12-13,2024-12-20,used,"Axon Enterprise, Inc."
+NDX100,2024-12-23,2024-12-13,remove,SMCI,Supermicro,annual reconstitution,SMCI,2024-12-13,2024-12-20,used (name differs: check),"Super Micro Computer, Inc."
+NDX100,2023-12-18,2023-12-08,add,CDW,CDW,annual reconstitution,CDW,2023-12-08,2023-12-15,used,CDW Corporation
+NDX100,2023-12-18,2023-12-08,remove,ALGN,Align Technology,annual reconstitution,ALGN,2023-12-08,2023-12-15,used,"Align Technology, Inc."
+NDX100,2023-12-18,2023-12-08,add,CCEP,Coca-Cola Europacific Partners,annual reconstitution,CCEP,2023-12-08,2023-12-15,used,Coca-Cola Europacific Partners PLC
+NDX100,2023-12-18,2023-12-08,remove,EBAY,EBay,annual reconstitution,EBAY,2023-12-08,2023-12-15,used,eBay Inc.
+NDX100,2023-12-18,2023-12-08,add,DASH,DoorDash,annual reconstitution,DASH,2023-12-08,2023-12-15,used,"DoorDash, Inc."
+NDX100,2023-12-18,2023-12-08,remove,ENPH,Enphase Energy,annual reconstitution,ENPH,2023-12-08,2023-12-15,used,"Enphase Energy, Inc."
+NDX100,2023-12-18,2023-12-08,add,MDB,MongoDB,annual reconstitution,MDB,2023-12-08,2023-12-15,used,"MongoDB, Inc."
+NDX100,2023-12-18,2023-12-08,remove,JD,JD.com,annual reconstitution,JD,2023-12-08,2023-12-15,used,"JD.com, Inc."
+NDX100,2023-12-18,2023-12-08,add,ROP,Roper Technologies,annual reconstitution,ROP,2023-12-08,2023-12-15,used,"Roper Technologies, Inc."
+NDX100,2023-12-18,2023-12-08,remove,LCID,Lucid Group,annual reconstitution,LCID,2023-12-08,2023-12-15,used,"Lucid Group, Inc."
+NDX100,2023-12-18,2023-12-08,add,SPLK,Splunk,annual reconstitution,SPLK,2023-12-08,2023-12-15,no price history (delisted),
+NDX100,2023-12-18,2023-12-08,remove,ZM,Zoom Video Communications,annual reconstitution,ZM,2023-12-08,2023-12-15,used,"Zoom Communications, Inc."
+NDX100,2022-12-19,2022-12-09,add,CSGP,CoStar Group,annual reconstitution,CSGP,2022-12-09,2022-12-16,used,"CoStar Group, Inc."
+NDX100,2022-12-19,2022-12-09,remove,VRSN,VeriSign,annual reconstitution,VRSN,2022-12-09,2022-12-16,used,"VeriSign, Inc."
+NDX100,2022-12-19,2022-12-09,add,RIVN,Rivian Automotive,annual reconstitution,RIVN,2022-12-09,2022-12-16,used,"Rivian Automotive, Inc."
+NDX100,2022-12-19,2022-12-09,remove,SWKS,Skyworks,annual reconstitution,SWKS,2022-12-09,2022-12-16,used,"Skyworks Solutions, Inc."
+NDX100,2022-12-19,2022-12-09,remove,NTES,NetEase,annual reconstitution,NTES,2022-12-09,2022-12-16,used,"NetEase, Inc."
+NDX100,2022-12-19,2022-12-09,add,WBD,Warner Bros. Discovery,annual reconstitution,WBD,2022-12-09,2022-12-16,under 90 days of prior trading,Warner Bros. Discovery Inc
+NDX100,2022-12-19,2022-12-09,remove,SPLK,Splunk,annual reconstitution,SPLK,2022-12-09,2022-12-16,no price history (delisted),
+NDX100,2022-12-19,2022-12-09,add,GFS,GlobalFoundries,annual reconstitution,GFS,2022-12-09,2022-12-16,used,GLOBALFOUNDRIES Inc.
+NDX100,2022-12-19,2022-12-09,remove,BIDU,Baidu,annual reconstitution,BIDU,2022-12-09,2022-12-16,used,"Baidu, Inc."
+NDX100,2022-12-19,2022-12-09,add,BKR,Baker Hughes,annual reconstitution,BKR,2022-12-09,2022-12-16,used,Baker Hughes Company
+NDX100,2022-12-19,2022-12-09,remove,MTCH,Match Group,annual reconstitution,MTCH,2022-12-09,2022-12-16,used,
+NDX100,2022-12-19,2022-12-09,add,FANG,Diamondback Energy,annual reconstitution,FANG,2022-12-09,2022-12-16,used,"Diamondback Energy, Inc."
+NDX100,2022-12-19,2022-12-09,remove,DOCU,DocuSign,annual reconstitution,DOCU,2022-12-09,2022-12-16,used,"DocuSign, Inc."
+NDX100,2021-12-20,2021-12-10,add,ABNB,Airbnb,annual reconstitution,ABNB,2021-12-10,2021-12-17,used,"Airbnb, Inc."
+NDX100,2021-12-20,2021-12-10,remove,CDW,CDW,annual reconstitution,CDW,2021-12-10,2021-12-17,used,CDW Corporation
+NDX100,2021-12-20,2021-12-10,add,FTNT,Fortinet,annual reconstitution,FTNT,2021-12-10,2021-12-17,used,"Fortinet, Inc."
+NDX100,2021-12-20,2021-12-10,remove,FOXA,Fox Corporation,annual reconstitution,FOXA,2021-12-10,2021-12-17,used,Fox Corporation
+NDX100,2021-12-20,2021-12-10,remove,FOX,Fox Corporation,annual reconstitution,FOX,2021-12-10,2021-12-17,used,Fox Corporation
+NDX100,2021-12-20,2021-12-10,add,PANW,Palo Alto Networks,annual reconstitution,PANW,2021-12-10,2021-12-17,used,"Palo Alto Networks, Inc."
+NDX100,2021-12-20,2021-12-10,remove,CERN,Cerner,annual reconstitution,CERN,2021-12-10,2021-12-17,no price history (delisted),
+NDX100,2021-12-20,2021-12-10,add,LCID,Lucid Group,annual reconstitution,LCID,2021-12-10,2021-12-17,used,"Lucid Group, Inc."
+NDX100,2021-12-20,2021-12-10,remove,CHKP,Check Point,annual reconstitution,CHKP,2021-12-10,2021-12-17,used,Check Point Software Technologies Ltd.
+NDX100,2021-12-20,2021-12-10,add,ZS,Zscaler,annual reconstitution,ZS,2021-12-10,2021-12-17,used,"Zscaler, Inc."
+NDX100,2021-12-20,2021-12-10,remove,TCOM,Trip.com,annual reconstitution,TCOM,2021-12-10,2021-12-17,used,Trip.com Group Limited
+NDX100,2021-12-20,2021-12-10,add,DDOG,Datadog,annual reconstitution,DDOG,2021-12-10,2021-12-17,used,"Datadog, Inc."
+NDX100,2021-12-20,2021-12-10,remove,INCY,Incyte,annual reconstitution,INCY,2021-12-10,2021-12-17,used,Incyte Corporation
+NDX100,2020-12-21,2020-12-11,add,AEP,American Electric Power,annual reconstitution,AEP,2020-12-11,2020-12-18,used,"American Electric Power Company, Inc."
+NDX100,2020-12-21,2020-12-11,remove,BMRN,BioMarin Pharmaceutical,annual reconstitution,BMRN,2020-12-11,2020-12-18,used,BioMarin Pharmaceutical Inc.
+NDX100,2020-12-21,2020-12-11,add,MRVL,Marvell Technology,annual reconstitution,MRVL,2020-12-11,2020-12-18,used,"Marvell Technology, Inc."
+NDX100,2020-12-21,2020-12-11,remove,CTXS,Citrix Systems,annual reconstitution,CTXS,2020-12-11,2020-12-18,no price history (delisted),
+NDX100,2020-12-21,2020-12-11,add,MTCH,Match Group,annual reconstitution,MTCH,2020-12-11,2020-12-18,used,
+NDX100,2020-12-21,2020-12-11,remove,EXPE,Expedia,annual reconstitution,EXPE,2020-12-11,2020-12-18,used,"Expedia Group, Inc."
+NDX100,2020-12-21,2020-12-11,add,OKTA,Okta,annual reconstitution,OKTA,2020-12-11,2020-12-18,used,"Okta, Inc."
+NDX100,2020-12-21,2020-12-11,remove,LBTYA,Liberty Global,annual reconstitution,LBTYA,2020-12-11,2020-12-18,used,Liberty Global Ltd.
+NDX100,2020-12-21,2020-12-11,remove,LBTYK,Liberty Global,annual reconstitution,LBTYK,2020-12-11,2020-12-18,used,Liberty Global Ltd.
+NDX100,2020-12-21,2020-12-11,add,PTON,Peloton,annual reconstitution,PTON,2020-12-11,2020-12-18,used,"Peloton Interactive, Inc."
+NDX100,2020-12-21,2020-12-11,remove,TTWO,Take-Two Interactive,annual reconstitution,TTWO,2020-12-11,2020-12-18,used,"Take-Two Interactive Software, Inc."
+NDX100,2020-12-21,2020-12-11,add,TEAM,Atlassian,annual reconstitution,TEAM,2020-12-11,2020-12-18,used,Atlassian Corporation
+NDX100,2020-12-21,2020-12-11,remove,ULTA,Ulta Beauty,annual reconstitution,ULTA,2020-12-11,2020-12-18,used,"Ulta Beauty, Inc."
+NDX100,2019-12-23,2019-12-13,add,ANSS,Ansys,annual reconstitution,ANSS,2019-12-13,2019-12-20,under 90 days of prior trading,Leverage Shares 1X Short Anthropic Daily ETF
+NDX100,2019-12-23,2019-12-13,remove,HAS,Hasbro,annual reconstitution,HAS,2019-12-13,2019-12-20,used,"Hasbro, Inc."
+NDX100,2019-12-23,2019-12-13,add,CDW,CDW,annual reconstitution,CDW,2019-12-13,2019-12-20,used,CDW Corporation
+NDX100,2019-12-23,2019-12-13,remove,HSIC,Henry Schein,annual reconstitution,HSIC,2019-12-13,2019-12-20,used,"Henry Schein, Inc."
+NDX100,2019-12-23,2019-12-13,add,CPRT,Copart,annual reconstitution,CPRT,2019-12-13,2019-12-20,used,"Copart, Inc."
+NDX100,2019-12-23,2019-12-13,remove,JBHT,J.B. Hunt,annual reconstitution,JBHT,2019-12-13,2019-12-20,used,"J.B. Hunt Transport Services, Inc."
+NDX100,2019-12-23,2019-12-13,add,CSGP,CoStar Group,annual reconstitution,CSGP,2019-12-13,2019-12-20,used,"CoStar Group, Inc."
+NDX100,2019-12-23,2019-12-13,remove,MYL,Mylan,annual reconstitution,VTRS,2019-12-13,2019-12-20,used,Viatris Inc.
+NDX100,2019-12-23,2019-12-13,add,SGEN,Seattle Genetics,annual reconstitution,SGEN,2019-12-13,2019-12-20,no price history (delisted),
+NDX100,2019-12-23,2019-12-13,remove,NLOK,NortonLifeLock,annual reconstitution,GEN,2019-12-13,2019-12-20,used,Gen Digital Inc.
+NDX100,2019-12-23,2019-12-13,add,SPLK,Splunk,annual reconstitution,SPLK,2019-12-13,2019-12-20,no price history (delisted),
+NDX100,2019-12-23,2019-12-13,remove,WYNN,Wynn Resorts,annual reconstitution,WYNN,2019-12-13,2019-12-20,used,"Wynn Resorts, Limited"
+NDX100,2018-12-24,2018-12-14,add,AMD,Advanced Micro Devices,annual reconstitution,AMD,2018-12-14,2018-12-21,used,"Advanced Micro Devices, Inc."
+NDX100,2018-12-24,2018-12-14,remove,ESRX,Express Scripts,annual reconstitution,ESRX,2018-12-14,2018-12-21,no price history (delisted),
+NDX100,2018-12-24,2018-12-14,add,LULU,lululemon Athletica,annual reconstitution,LULU,2018-12-14,2018-12-21,used,lululemon athletica inc.
+NDX100,2018-12-24,2018-12-14,remove,HOLX,Hologic,annual reconstitution,HOLX,2018-12-14,2018-12-21,no price history (delisted),
+NDX100,2018-12-24,2018-12-14,add,NTAP,NetApp,annual reconstitution,NTAP,2018-12-14,2018-12-21,used,"NetApp, Inc."
+NDX100,2018-12-24,2018-12-14,remove,QRTEA,Qurate Retail,annual reconstitution,QRTEA,2018-12-14,2018-12-21,no price history (delisted),
+NDX100,2018-12-24,2018-12-14,add,UAL,United Continental Holdings,annual reconstitution,UAL,2018-12-14,2018-12-21,used,"United Airlines Holdings, Inc."
+NDX100,2018-12-24,2018-12-14,remove,SHPG,Shire PLC,annual reconstitution,SHPG,2018-12-14,2018-12-21,no price history (delisted),
+NDX100,2018-12-24,2018-12-14,add,VRSN,Verisign,annual reconstitution,VRSN,2018-12-14,2018-12-21,used,"VeriSign, Inc."
+NDX100,2018-12-24,2018-12-14,remove,STX,Seagate Technology,annual reconstitution,STX,2018-12-14,2018-12-21,used,Seagate Technology Holdings plc
+NDX100,2018-12-24,2018-12-14,add,WLTW,Willis Towers Watson,annual reconstitution,WLTW,2018-12-14,2018-12-21,no price history (delisted),
+NDX100,2018-12-24,2018-12-14,remove,VOD,Vodafone,annual reconstitution,VOD,2018-12-14,2018-12-21,used,Vodafone Group Public Limited Company

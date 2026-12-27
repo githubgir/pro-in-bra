@@ -1,0 +1,5 @@
+index_id,measure,years,events,bps_per_year,se,usd_per_year
+NDX100,run_up,8,8,0.981326,1.11058,5.78486e+07
+NDX100,reversal,8,8,0.592238,2.94806,1.34649e+07
+SP500,run_up,8,82,7.85237,1.62406,5.53031e+09
+SP500,reversal,8,80,1.36598,2.57187,1.78868e+09

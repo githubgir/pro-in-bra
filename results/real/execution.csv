@@ -1,0 +1,15 @@
+index_id,schedule,years,gross_bps,se,tcost_bps,net_bps,te_bps
+NDX100,Trade-date close (benchmark),8,0,0,0,0,0
+NDX100,First close after news,8,0.653838,1.5622,1.07312,-0.419286,3.94173
+NDX100,Spread: news to trade date,8,0.603347,1.05758,0.398196,0.205151,2.51623
+NDX100,"Half early, half at close",8,0.326919,0.781102,0.38413,-0.0572109,1.97087
+NDX100,Spread: E-2 to E+2,8,0.483523,0.582575,0.398196,0.0853273,1.39289
+NDX100,Spread: E to E+9,8,1.24614,0.926523,0.325265,0.920878,2.80271
+NDX100,Spread: E+1 to E+20,8,2.06941,1.89236,0.264999,1.80442,5.02652
+SP500,Trade-date close (benchmark),8,0,0,0,0,0
+SP500,First close after news,8,1.9942,0.869952,0.720656,1.27354,6.78689
+SP500,Spread: news to trade date,8,1.91199,1.2343,0.251569,1.66042,4.24564
+SP500,"Half early, half at close",8,0.997099,0.434976,0.258738,0.738361,3.39345
+SP500,Spread: E-2 to E+2,8,2.04612,1.8576,0.276145,1.76997,3.16549
+SP500,Spread: E to E+9,8,0.601324,1.27817,0.221692,0.379632,6.80199
+SP500,Spread: E+1 to E+20,8,-0.35999,1.27717,0.182074,-0.542064,9.22409

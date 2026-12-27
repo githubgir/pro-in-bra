@@ -1,0 +1,49 @@
+window,k,se,t,p,n,dates,scope,spec,inclusion,inclusion_t
+run_in,-0.273441,0.371317,-0.736409,0.485423,80,8,NDX100,demand only,,
+announce,0.0648615,0.0932329,0.695693,0.509052,80,8,NDX100,demand only,,
+drift,-0.0824545,0.105536,-0.781295,0.460232,80,8,NDX100,demand only,,
+run_up,-0.017593,0.0985978,-0.178432,0.863438,80,8,NDX100,demand only,,
+reversal,-0.21351,0.336376,-0.634737,0.545778,80,8,NDX100,demand only,,
+permanent,-0.231103,0.367884,-0.628197,0.549813,80,8,NDX100,demand only,,
+run_in,-0.219745,0.924134,-0.237785,0.818858,80,8,NDX100,demand + inclusion dummy,-0.00180659,-0.0847516
+announce,0.110275,0.287283,0.383855,0.712479,80,8,NDX100,demand + inclusion dummy,-0.00152794,-0.206488
+drift,-0.294016,0.234,-1.25648,0.249247,80,8,NDX100,demand + inclusion dummy,0.00711799,1.07358
+run_up,-0.183741,0.304037,-0.604339,0.564684,80,8,NDX100,demand + inclusion dummy,0.00559005,0.60504
+reversal,-0.574637,0.834634,-0.68849,0.513308,80,8,NDX100,demand + inclusion dummy,0.0121501,0.430196
+permanent,-0.758378,0.943615,-0.803694,0.448001,80,8,NDX100,demand + inclusion dummy,0.0177401,0.566011
+run_in,-0.831364,0.587154,-1.41592,0.19972,80,8,NDX100,"with momentum, size",,
+announce,0.110726,0.115278,0.960507,0.368795,80,8,NDX100,"with momentum, size",,
+drift,-0.207681,0.11912,-1.74346,0.124777,80,8,NDX100,"with momentum, size",,
+run_up,-0.096955,0.130875,-0.740823,0.482905,80,8,NDX100,"with momentum, size",,
+reversal,-0.4231,0.39781,-1.06357,0.32283,80,8,NDX100,"with momentum, size",,
+permanent,-0.520055,0.419271,-1.24038,0.254795,80,8,NDX100,"with momentum, size",,
+run_in,-0.382882,0.421463,-0.908459,0.393836,80,8,NDX100,price per % of market cap,,
+announce,0.0758386,0.0919797,0.824514,0.436838,80,8,NDX100,price per % of market cap,,
+drift,-0.0649242,0.138904,-0.467404,0.654412,80,8,NDX100,price per % of market cap,,
+run_up,0.0109144,0.133869,0.08153,0.937303,80,8,NDX100,price per % of market cap,,
+reversal,-0.188014,0.52269,-0.359705,0.729675,80,8,NDX100,price per % of market cap,,
+permanent,-0.1771,0.558529,-0.317082,0.760429,80,8,NDX100,price per % of market cap,,
+run_in,0.50212,0.082164,6.11119,3.40182e-08,179,81,SP500,demand only,,
+announce,0.175218,0.046299,3.78447,0.000296199,179,81,SP500,demand only,,
+drift,0.0236858,0.0436682,0.542404,0.589048,179,81,SP500,demand only,,
+run_up,0.198903,0.0555603,3.57995,0.000587773,179,81,SP500,demand only,,
+reversal,-0.0493859,0.0759174,-0.650522,0.517267,174,79,SP500,demand only,,
+permanent,0.164163,0.092928,1.76656,0.0812144,174,79,SP500,demand only,,
+run_in,0.536705,0.303019,1.77119,0.0803378,179,81,SP500,demand + inclusion dummy,-0.00287404,-0.116241
+announce,0.220493,0.119797,1.84055,0.0693959,179,81,SP500,demand + inclusion dummy,-0.00376244,-0.396203
+drift,0.0134796,0.107407,0.125501,0.900442,179,81,SP500,demand + inclusion dummy,0.000848153,0.0980303
+run_up,0.233972,0.143056,1.63553,0.105867,179,81,SP500,demand + inclusion dummy,-0.00291429,-0.263906
+reversal,-0.37176,0.225441,-1.64904,0.103162,174,79,SP500,demand + inclusion dummy,0.0267075,1.51279
+permanent,-0.10681,0.246417,-0.433451,0.665883,174,79,SP500,demand + inclusion dummy,0.022449,1.16629
+run_in,0.228489,0.183448,1.24552,0.216575,179,81,SP500,"with momentum, size",,
+announce,-0.103824,0.0961459,-1.07986,0.283451,179,81,SP500,"with momentum, size",,
+drift,-0.00900652,0.0683834,-0.131706,0.895547,179,81,SP500,"with momentum, size",,
+run_up,-0.11283,0.0953739,-1.18303,0.240301,179,81,SP500,"with momentum, size",,
+reversal,0.0806648,0.131003,0.615748,0.539854,174,79,SP500,"with momentum, size",,
+permanent,-0.0255085,0.156802,-0.162679,0.871192,174,79,SP500,"with momentum, size",,
+run_in,0.213437,0.0416583,5.12351,2.03299e-06,179,81,SP500,price per % of market cap,,
+announce,0.0713011,0.0222308,3.20731,0.0019273,179,81,SP500,price per % of market cap,,
+drift,0.0118306,0.0204613,0.578194,0.564757,179,81,SP500,price per % of market cap,,
+run_up,0.0831317,0.0261202,3.18267,0.0020787,179,81,SP500,price per % of market cap,,
+reversal,-0.0018754,0.034434,-0.0544638,0.956705,174,79,SP500,price per % of market cap,,
+permanent,0.0861372,0.0421656,2.04283,0.0444471,174,79,SP500,price per % of market cap,,
