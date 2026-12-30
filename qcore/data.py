@@ -46,7 +46,7 @@ def fetch(url: str, params: dict | None = None, retries: int = 5, missing_ok: bo
                 raise
         except requests.RequestException as exc:
             error = exc
-        time.sleep(2 ** attempt)
+        time.sleep(min(60, 5 * 2 ** attempt))
     raise RuntimeError(f"giving up on {url}") from error
 
 
@@ -71,16 +71,15 @@ def yahoo_history(ticker: str, start: str, end: str) -> pd.DataFrame | None:
     return frame[~frame.index.duplicated(keep="last")]
 
 
-def yahoo_panel(tickers: list[str], start: str, end: str, workers: int = 6) -> dict[str, pd.DataFrame]:
-    """{'close','adj','volume'} -> dates x tickers. Tickers without data are dropped."""
-    def one(ticker: str) -> pd.DataFrame | None:
-        try:
-            return yahoo_history(ticker, start, end)
-        except (RuntimeError, requests.RequestException):
-            return None
+def yahoo_panel(tickers: list[str], start: str, end: str, workers: int = 2) -> dict[str, pd.DataFrame]:
+    """{'close','adj','volume'} -> dates x tickers.
 
+    Tickers Yahoo has no history for are left out. A failed download raises instead, so a rate
+    limit cannot quietly shrink the universe; rerun to resume from the cache.
+    """
     with ThreadPoolExecutor(workers) as pool:
-        frames = {t: f for t, f in zip(tickers, pool.map(one, tickers)) if f is not None}
+        histories = pool.map(lambda t: yahoo_history(t, start, end), tickers)
+        frames = {t: f for t, f in zip(tickers, histories) if f is not None}
     return {field: pd.DataFrame({t: f[field] for t, f in frames.items()}).sort_index()
             for field in ("close", "adj", "volume")}
 
