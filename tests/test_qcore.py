@@ -73,3 +73,12 @@ def test_vol_target_uses_only_past_returns(rng):
     after = portfolio.vol_target(shocked, pd.Series(1.0, r.index), 0.1, 252, 20)
     pd.testing.assert_series_equal(base.iloc[:151], after.iloc[:151])
     assert after.iloc[151] < base.iloc[151]
+
+
+def test_report_tables_format_counts_and_nested_labels(tmp_path):
+    from qcore.report import Report
+    index = pd.MultiIndex.from_tuples([("A", "x"), ("A", "y")])
+    report = Report("T", tmp_path)
+    report.table("H", pd.DataFrame({"months": [1288.0, 235.0], "slope": [0.1234, np.nan]}, index=index), ".2f")
+    body = report.write().read_text()
+    assert "A: x" in body and "1,288 " in body and "0.12" in body and "nan" not in body

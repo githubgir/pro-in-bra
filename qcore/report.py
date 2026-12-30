@@ -36,8 +36,18 @@ class Report:
         self.parts.append(body.strip() + "\n")
 
     def table(self, heading: str, frame: pd.DataFrame, fmt: str = ".3f", note: str = "") -> None:
+        frame = frame.copy()
+        if isinstance(frame.index, pd.MultiIndex):
+            frame.index = [": ".join(map(str, key)) for key in frame.index]
+        # Counts read better without decimals, and a string keeps tabulate from adding them back.
+        for i, column in enumerate(frame.columns):
+            values = frame.iloc[:, i]
+            if pd.api.types.is_numeric_dtype(values):
+                whole = values.notna().all() and (values % 1 == 0).all() and values.abs().max() > 1
+                frame.isetitem(i, [f"{v:,.0f}" if whole else "" if pd.isna(v) else f"{v:{fmt}}" for v in values])
+        align = ["left"] + ["right"] * frame.shape[1]
         self.parts.append(f"## {heading}\n")
-        self.parts.append(frame.to_markdown(floatfmt=fmt) + "\n")
+        self.parts.append(frame.to_markdown(disable_numparse=True, colalign=align) + "\n")
         if note:
             self.parts.append(note.strip() + "\n")
 
