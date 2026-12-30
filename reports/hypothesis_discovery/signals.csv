@@ -1,0 +1,281 @@
+formula,theme,generation,t,holdout t,p,Bonferroni,Holm,BHY,Bayes
+"sub(indrank(div(assets, revenue)), indrank(div(delta(ppe), lag(assets))))",profitability x investment,1,-1.1309,-1.0998,0.2581,1.0000,1.0000,1.0000,0.6785
+"add(growth3(cfo), div(inventory, current_assets))",profitability x investment,1,-0.8580,0.9348,0.3909,1.0000,1.0000,1.0000,0.7346
+"mul(rank(div(delta(equity), lag(cfo))), rank(growth3(current_assets)))",profitability x investment,1,0.2871,1.4592,0.7740,1.0000,1.0000,1.0000,0.7933
+"sub(indrank(div(cfo, net_income)), indrank(growth(assets)))",profitability x investment,1,-1.2313,-0.3558,0.2182,1.0000,1.0000,1.0000,0.6521
+"add(div(sub(net_income, cfo), equity), growth3(capex))",profitability x investment,1,-0.2095,0.4108,0.8341,1.0000,1.0000,1.0000,0.7965
+"sub(rank(div(revenue, assets)), rank(div(delta(inventory), lag(capex))))",profitability x investment,2,2.7912,-0.0031,0.0053,1.0000,1.0000,0.3151,0.0752
+"mul(rank(div(delta(equity), mean3(cfo))), rank(growth3(current_assets)))",profitability x investment,2,0.9539,1.3592,0.3402,1.0000,1.0000,1.0000,0.7174
+"sub(indrank(div(assets, revenue)), mean3(div(delta(ppe), lag(assets))))",profitability x investment,2,-1.1333,-1.4611,0.2571,1.0000,1.0000,1.0000,0.6779
+"add(indrank(div(assets, revenue)), indrank(div(delta(ppe), lag(assets))))",profitability x investment,2,-2.3951,0.0859,0.0166,1.0000,1.0000,0.5900,0.1851
+"add(growth3(cfo), div(cfo, current_assets))",profitability x investment,2,-2.1516,-0.2837,0.0314,1.0000,1.0000,0.8965,0.2832
+"add(growth3(cfo), div(capex, current_assets))",profitability x investment,3,-1.9244,-0.0031,0.0543,1.0000,1.0000,1.0000,0.3857
+"sub(div(cfo, net_income), div(ppe, inventory))",profitability x investment,3,1.4113,1.3365,0.1582,1.0000,1.0000,1.0000,0.5964
+"add(indrank(div(assets, equity)), indrank(div(sub(capex, inventory), inventory)))",profitability x investment,3,-0.1988,-0.1395,0.8424,1.0000,1.0000,1.0000,0.7968
+"sub(rank(div(revenue, assets)), neg(div(delta(inventory), lag(capex))))",profitability x investment,3,0.7370,1.0219,0.4611,1.0000,1.0000,1.0000,0.7530
+"add(growth3(revenue), div(cfo, current_assets))",profitability x investment,3,-0.4180,-0.2910,0.6759,1.0000,1.0000,1.0000,0.7857
+"sub(rank(div(revenue, assets)), square(div(delta(inventory), lag(capex))))",profitability x investment,4,1.9490,-1.6737,0.0513,1.0000,1.0000,1.0000,0.3745
+"add(growth3(gross_profit), div(capex, current_assets))",profitability x investment,4,0.3775,0.5204,0.7058,1.0000,1.0000,1.0000,0.7884
+"sub(rank(div(revenue, cfo)), rank(div(delta(inventory), lag(capex))))",profitability x investment,4,1.3021,-0.4568,0.1929,1.0000,1.0000,1.0000,0.6315
+"add(growth3(cfo), div(capex, revenue))",profitability x investment,4,-0.6665,0.4994,0.5051,1.0000,1.0000,1.0000,0.7621
+"sub(rank(div(sub(gross_profit, assets), equity)), rank(div(delta(current_assets), lag(current_assets))))",profitability x investment,4,-0.0320,-0.5883,0.9745,1.0000,1.0000,1.0000,0.7999
+"add(growth3(div(assets, revenue)), indrank(div(delta(ppe), lag(assets))))",profitability x investment,5,-1.9818,0.2455,0.0475,1.0000,1.0000,1.0000,0.3595
+"add(growth3(operating_income), div(capex, current_assets))",profitability x investment,5,-1.6937,-0.1889,0.0903,1.0000,1.0000,1.0000,0.4880
+"add(growth3(cfo), div(capex, cfo))",profitability x investment,5,-1.3422,1.2109,0.1795,1.0000,1.0000,1.0000,0.6191
+"sub(rank(growth3(equity)), rank(div(assets, current_assets)))",profitability x investment,5,1.6691,1.0594,0.0951,1.0000,1.0000,1.0000,0.4983
+"add(indrank(div(assets, ppe)), indrank(div(delta(ppe), lag(assets))))",profitability x investment,5,-0.4695,0.5708,0.6387,1.0000,1.0000,1.0000,0.7818
+"sub(rank(div(revenue, assets)), square(div(delta(cfo), lag(capex))))",profitability x investment,6,-0.9356,-1.6873,0.3495,1.0000,1.0000,1.0000,0.7208
+"sub(indrank(div(operating_income, equity)), indrank(growth3(ppe)))",profitability x investment,6,-0.7798,-1.6836,0.4355,1.0000,1.0000,1.0000,0.7469
+"sub(rank(div(revenue, assets)), delta(div(delta(inventory), lag(capex))))",profitability x investment,6,0.9696,0.1941,0.3323,1.0000,1.0000,1.0000,0.7143
+"add(growth3(cfo), div(operating_income, current_assets))",profitability x investment,6,-2.7261,-0.2622,0.0064,1.0000,1.0000,0.3555,0.0887
+"add(rank(div(assets, gross_profit)), rank(div(delta(ppe), lag(inventory))))",profitability x investment,6,-0.4830,1.5459,0.6291,1.0000,1.0000,1.0000,0.7807
+"sub(indrank(div(equity, gross_profit)), indrank(growth(capex)))",profitability x investment,7,-1.0581,-1.5030,0.2900,1.0000,1.0000,1.0000,0.6956
+"add(growth3(gross_profit), div(cfo, current_assets))",profitability x investment,7,0.1484,-0.2695,0.8821,1.0000,1.0000,1.0000,0.7982
+"mul(growth3(div(assets, revenue)), indrank(div(delta(ppe), lag(assets))))",profitability x investment,7,-0.1773,2.2167,0.8593,1.0000,1.0000,1.0000,0.7975
+"add(growth3(cfo), div(cfo, revenue))",profitability x investment,7,-0.4960,0.2388,0.6199,1.0000,1.0000,1.0000,0.7796
+"add(indrank(div(assets, revenue)), indrank(div(delta(capex), lag(assets))))",profitability x investment,7,-1.3880,-1.2270,0.1651,1.0000,1.0000,1.0000,0.6042
+"add(rank(div(revenue, cfo)), rank(growth(assets)))",valuation x quality,1,1.2154,0.9683,0.2242,1.0000,1.0000,1.0000,0.6565
+"add(rank(growth3(revenue)), rank(growth3(net_income)))",valuation x quality,1,1.4327,0.3131,0.1520,1.0000,1.0000,1.0000,0.5891
+"mul(indrank(div(sub(cfo, dividends), cfo)), indrank(div(delta(gross_profit), lag(gross_profit))))",valuation x quality,1,0.0262,-0.6131,0.9791,1.0000,1.0000,1.0000,0.7999
+"sub(rank(div(equity, revenue)), rank(div(liabilities, interest)))",valuation x quality,1,-0.6766,-2.0578,0.4986,1.0000,1.0000,1.0000,0.7609
+"add(div(sub(dividends, equity), net_income), div(gross_profit, interest))",valuation x quality,1,0.3021,1.7833,0.7626,1.0000,1.0000,1.0000,0.7926
+"mul(rank(growth3(market_cap)), rank(growth(assets)))",valuation x quality,2,0.6514,-0.3084,0.5148,1.0000,1.0000,1.0000,0.7639
+"sub(rank(div(revenue, cfo)), rank(growth(assets)))",valuation x quality,2,0.2230,0.6300,0.8235,1.0000,1.0000,1.0000,0.7960
+"sub(rank(growth3(cfo)), rank(div(sub(retained_earnings, assets), cfo)))",valuation x quality,2,-0.2567,1.1561,0.7974,1.0000,1.0000,1.0000,0.7947
+"add(div(sub(dividends, revenue), net_income), div(gross_profit, interest))",valuation x quality,2,0.6895,1.7098,0.4905,1.0000,1.0000,1.0000,0.7593
+"add(rank(div(cfo, dividends)), rank(div(delta(net_income), lag(liabilities))))",valuation x quality,2,0.1845,2.1338,0.8536,1.0000,1.0000,1.0000,0.7973
+"mul(rank(div(revenue, net_income)), rank(div(net_income, assets)))",valuation x quality,3,2.9057,3.1275,0.0037,1.0000,0.9528,0.2794,0.0555
+"sub(rank(div(sub(net_income, revenue), equity)), rank(div(interest, gross_profit)))",valuation x quality,3,0.4404,0.0787,0.6596,1.0000,1.0000,1.0000,0.7840
+"add(div(sub(dividends, interest), net_income), div(gross_profit, interest))",valuation x quality,3,-0.2842,-0.1321,0.7763,1.0000,1.0000,1.0000,0.7935
+"sub(growth(div(equity, revenue)), rank(div(liabilities, interest)))",valuation x quality,3,0.0211,-1.0436,0.9831,1.0000,1.0000,1.0000,0.8000
+"add(rank(growth3(revenue)), square(growth3(net_income)))",valuation x quality,3,2.1980,2.4490,0.0279,1.0000,1.0000,0.8241,0.2632
+"mul(growth(equity), growth(gross_profit))",valuation x quality,4,-0.0793,2.1490,0.9368,1.0000,1.0000,1.0000,0.7995
+"add(rank(growth3(revenue)), mean3(growth3(net_income)))",valuation x quality,4,-0.5738,0.8044,0.5661,1.0000,1.0000,1.0000,0.7724
+"sub(indrank(div(delta(market_cap), lag(revenue))), indrank(div(delta(assets), lag(interest))))",valuation x quality,4,1.4676,-0.2040,0.1422,1.0000,1.0000,1.0000,0.5767
+"add(rank(growth3(revenue)), square(growth(net_income)))",valuation x quality,4,2.7446,1.1143,0.0061,1.0000,1.0000,0.3514,0.0847
+"add(delta(div(revenue, cfo)), rank(growth(assets)))",valuation x quality,4,1.0422,1.5945,0.2973,1.0000,1.0000,1.0000,0.6991
+"sub(indrank(div(delta(revenue), lag(dividends))), indrank(div(delta(cfo), lag(assets))))",valuation x quality,5,0.4145,2.1389,0.6785,1.0000,1.0000,1.0000,0.7859
+"mul(delta(div(revenue, net_income)), rank(div(net_income, assets)))",valuation x quality,5,1.2076,1.4748,0.2272,1.0000,1.0000,1.0000,0.6586
+"add(rank(div(dividends, revenue)), rank(div(net_income, liabilities)))",valuation x quality,5,-2.5449,-3.1558,0.0109,1.0000,1.0000,0.5283,0.1356
+"add(div(delta(cfo), lag(market_cap)), div(retained_earnings, gross_profit))",valuation x quality,5,-2.8554,-2.8491,0.0043,1.0000,1.0000,0.2794,0.0636
+"mul(rank(growth3(market_cap)), rank(div(interest, liabilities)))",valuation x quality,5,-1.6298,0.4707,0.1031,1.0000,1.0000,1.0000,0.5145
+"add(rank(growth3(revenue)), indrank(growth(net_income)))",valuation x quality,6,0.9931,0.6632,0.3206,1.0000,1.0000,1.0000,0.7095
+"mul(mean3(div(revenue, net_income)), rank(div(net_income, assets)))",valuation x quality,6,1.2283,0.6480,0.2193,1.0000,1.0000,1.0000,0.6529
+"add(rank(growth3(revenue)), square(growth(cfo)))",valuation x quality,6,1.7589,1.3753,0.0786,1.0000,1.0000,1.0000,0.4599
+"add(div(delta(cfo), lag(retained_earnings)), div(retained_earnings, gross_profit))",valuation x quality,6,-2.4739,-2.7277,0.0134,1.0000,1.0000,0.5645,0.1579
+"sub(rank(div(net_income, equity)), rank(div(sub(cfo, liabilities), assets)))",valuation x quality,6,-1.4981,-0.9596,0.1341,1.0000,1.0000,1.0000,0.5657
+"mul(rank(div(revenue, gross_profit)), rank(div(net_income, assets)))",valuation x quality,7,0.2540,-1.5456,0.7995,1.0000,1.0000,1.0000,0.7948
+"add(indrank(div(delta(cfo), lag(revenue))), indrank(div(liabilities, net_income)))",valuation x quality,7,-1.2301,-1.3920,0.2187,1.0000,1.0000,1.0000,0.6524
+"mul(div(delta(cfo), lag(retained_earnings)), div(retained_earnings, gross_profit))",valuation x quality,7,-1.0404,0.7223,0.2982,1.0000,1.0000,1.0000,0.6995
+"mul(abs(div(revenue, net_income)), rank(div(net_income, assets)))",valuation x quality,7,-0.3963,-1.6509,0.6919,1.0000,1.0000,1.0000,0.7871
+"mul(growth3(div(revenue, net_income)), rank(div(net_income, assets)))",valuation x quality,7,2.0605,0.0655,0.0394,1.0000,1.0000,1.0000,0.3238
+"sub(rank(div(acquisitions, current_assets)), rank(div(sub(assets, buybacks), assets)))",investment x financing,1,-1.8853,-1.3696,0.0594,1.0000,1.0000,1.0000,0.4035
+"add(rank(div(delta(capex), lag(current_assets))), rank(div(stock_comp, buybacks)))",investment x financing,1,0.6537,2.0266,0.5133,1.0000,1.0000,1.0000,0.7636
+"mul(div(current_assets, ppe), growth(stock_comp))",investment x financing,1,1.0889,1.7241,0.2762,1.0000,1.0000,1.0000,0.6886
+"mul(growth3(acquisitions), growth3(equity))",investment x financing,1,-0.1242,1.0625,0.9012,1.0000,1.0000,1.0000,0.7988
+"sub(indrank(growth(ppe)), indrank(growth3(dividends)))",investment x financing,1,-1.2191,3.4284,0.2228,1.0000,1.0000,1.0000,0.6555
+"add(indrank(div(delta(ppe), lag(capex))), indrank(growth(equity)))",investment x financing,2,-0.6413,-0.0082,0.5213,1.0000,1.0000,1.0000,0.7651
+"sub(rank(div(acquisitions, current_assets)), rank(div(sub(assets, buybacks), ppe)))",investment x financing,2,-3.1914,-1.5359,0.0014,0.3964,0.3823,0.2172,0.0240
+"mul(indrank(div(delta(acquisitions), lag(ppe))), indrank(div(dividends, equity)))",investment x financing,2,-0.8883,-1.4405,0.3744,1.0000,1.0000,1.0000,0.7294
+"sub(rank(div(acquisitions, current_assets)), rank(div(sub(inventory, buybacks), assets)))",investment x financing,2,-1.4789,-1.4265,0.1392,1.0000,1.0000,1.0000,0.5727
+"sub(div(ppe, inventory), div(delta(buybacks), lag(debt)))",investment x financing,2,-1.7627,-2.0344,0.0780,1.0000,1.0000,1.0000,0.4583
+"add(indrank(div(capex, ppe)), indrank(div(assets, dividends)))",investment x financing,3,0.7487,2.8628,0.4541,1.0000,1.0000,1.0000,0.7514
+"sub(indrank(growth(ppe)), vol3(growth3(dividends)))",investment x financing,3,-1.3925,1.2825,0.1638,1.0000,1.0000,1.0000,0.6027
+"sub(rank(div(acquisitions, dividends)), rank(div(sub(inventory, buybacks), assets)))",investment x financing,3,0.1501,-0.3455,0.8807,1.0000,1.0000,1.0000,0.7982
+"sub(rank(div(acquisitions, buybacks)), rank(div(sub(assets, buybacks), ppe)))",investment x financing,3,-1.5247,-0.9365,0.1273,1.0000,1.0000,1.0000,0.5558
+"mul(rank(div(sub(current_assets, ppe), current_assets)), rank(growth(debt)))",investment x financing,3,0.2101,0.9952,0.8336,1.0000,1.0000,1.0000,0.7964
+"max(rank(div(acquisitions, current_assets)), rank(div(sub(inventory, buybacks), assets)))",investment x financing,4,-1.2350,2.0532,0.2168,1.0000,1.0000,1.0000,0.6511
+"mul(indrank(div(ppe, capex)), indrank(div(delta(buybacks), lag(debt))))",investment x financing,4,-1.1543,0.0224,0.2484,1.0000,1.0000,1.0000,0.6726
+"sub(rank(div(acquisitions, current_assets)), rank(div(sub(assets, buybacks), stock_comp)))",investment x financing,4,1.5642,1.2358,0.1178,1.0000,1.0000,1.0000,0.5406
+"mul(growth(inventory), div(delta(debt), lag(equity)))",investment x financing,4,0.0400,-0.5165,0.9681,1.0000,1.0000,1.0000,0.7999
+"sub(rank(div(acquisitions, dividends)), rank(div(sub(assets, buybacks), assets)))",investment x financing,4,1.1129,1.0532,0.2658,1.0000,1.0000,1.0000,0.6829
+"sub(abs(div(acquisitions, buybacks)), rank(div(sub(assets, buybacks), ppe)))",investment x financing,5,-1.9681,-0.3591,0.0491,1.0000,1.0000,1.0000,0.3658
+"sub(rank(div(acquisitions, current_assets)), rank(div(max(assets, buybacks), assets)))",investment x financing,5,-2.4289,-1.0971,0.0151,1.0000,1.0000,0.5762,0.1731
+"sub(rank(div(acquisitions, dividends)), rank(div(sub(assets, buybacks), ppe)))",investment x financing,5,-0.5497,-0.0803,0.5825,1.0000,1.0000,1.0000,0.7747
+"sub(div(capex, inventory), div(delta(buybacks), lag(debt)))",investment x financing,5,-0.5452,-1.9553,0.5856,1.0000,1.0000,1.0000,0.7752
+"add(indrank(div(current_assets, assets)), indrank(div(dividends, debt)))",investment x financing,5,-0.8653,1.0467,0.3869,1.0000,1.0000,1.0000,0.7334
+"add(indrank(div(sub(capex, acquisitions), ppe)), indrank(growth(assets)))",investment x financing,6,1.3209,0.5873,0.1866,1.0000,1.0000,1.0000,0.6257
+"sub(abs(div(inventory, buybacks)), rank(div(sub(assets, buybacks), ppe)))",investment x financing,6,-0.4312,0.4067,0.6663,1.0000,1.0000,1.0000,0.7847
+"sub(rank(div(acquisitions, current_assets)), rank(div(sub(stock_comp, buybacks), ppe)))",investment x financing,6,-3.3913,-2.0128,0.0007,0.1948,0.1913,0.2017,0.0126
+"sub(abs(div(acquisitions, buybacks)), rank(div(sub(assets, buybacks), debt)))",investment x financing,6,0.6792,-0.1910,0.4970,1.0000,1.0000,1.0000,0.7605
+"sub(rank(div(assets, current_assets)), rank(div(max(assets, buybacks), assets)))",investment x financing,6,-2.4311,-2.2506,0.0151,1.0000,1.0000,0.5762,0.1724
+"add(rank(div(delta(current_assets), lag(inventory))), rank(growth3(assets)))",investment x financing,7,0.2270,0.4208,0.8204,1.0000,1.0000,1.0000,0.7958
+"mul(div(current_assets, acquisitions), div(debt, assets))",investment x financing,7,0.5492,0.0628,0.5829,1.0000,1.0000,1.0000,0.7748
+"sub(abs(div(acquisitions, buybacks)), rank(div(sub(acquisitions, buybacks), ppe)))",investment x financing,7,-1.2989,0.2367,0.1940,1.0000,1.0000,1.0000,0.6325
+"sub(rank(growth3(current_assets)), rank(div(delta(assets), lag(buybacks))))",investment x financing,7,1.3930,0.7308,0.1636,1.0000,1.0000,1.0000,0.6026
+"mul(indrank(growth(assets)), indrank(div(delta(assets), lag(assets))))",investment x financing,7,2.6301,1.6663,0.0085,1.0000,1.0000,0.4243,0.1118
+"add(growth(equity), div(intangibles, goodwill))",profitability x intangibles,1,0.1481,-1.2223,0.8822,1.0000,1.0000,1.0000,0.7982
+"add(rank(div(assets, equity)), rank(div(goodwill, rnd)))",profitability x intangibles,1,-2.3597,-2.0521,0.0183,1.0000,1.0000,0.6239,0.1982
+"sub(div(net_income, gross_profit), growth3(revenue))",profitability x intangibles,1,-1.8979,-2.2995,0.0577,1.0000,1.0000,1.0000,0.3978
+"add(indrank(div(equity, gross_profit)), indrank(div(rnd, sga)))",profitability x intangibles,1,0.0559,0.5844,0.9554,1.0000,1.0000,1.0000,0.7997
+"sub(indrank(div(delta(gross_profit), lag(gross_profit))), indrank(div(assets, revenue)))",profitability x intangibles,1,0.9792,1.3111,0.3275,1.0000,1.0000,1.0000,0.7124
+"sub(div(rnd, gross_profit), growth3(revenue))",profitability x intangibles,2,-0.2595,0.0927,0.7953,1.0000,1.0000,1.0000,0.7946
+"sub(indrank(div(mean3(gross_profit), lag(gross_profit))), indrank(div(assets, revenue)))",profitability x intangibles,2,-0.6763,1.1936,0.4988,1.0000,1.0000,1.0000,0.7609
+"add(indrank(div(equity, gross_profit)), indrank(div(cfo, sga)))",profitability x intangibles,2,-2.0890,-2.2830,0.0367,1.0000,1.0000,1.0000,0.3110
+"add(rank(div(assets, equity)), rank(div(goodwill, gross_profit)))",profitability x intangibles,2,-1.8665,-1.6420,0.0620,1.0000,1.0000,1.0000,0.4120
+"add(sqrt(div(equity, gross_profit)), indrank(div(rnd, sga)))",profitability x intangibles,2,-0.0318,0.1194,0.9747,1.0000,1.0000,1.0000,0.7999
+"min(div(net_income, gross_profit), growth3(revenue))",profitability x intangibles,3,-1.7681,-1.1182,0.0771,1.0000,1.0000,1.0000,0.4559
+"add(rank(div(revenue, equity)), rank(div(goodwill, gross_profit)))",profitability x intangibles,3,-2.0614,-1.4929,0.0393,1.0000,1.0000,1.0000,0.3234
+"add(rank(div(assets, equity)), rank(div(equity, rnd)))",profitability x intangibles,3,-2.8526,-1.9956,0.0043,1.0000,1.0000,0.2794,0.0640
+"sub(indrank(div(delta(gross_profit), lag(gross_profit))), growth3(div(assets, revenue)))",profitability x intangibles,3,-0.0842,0.4865,0.9329,1.0000,1.0000,1.0000,0.7994
+"sub(growth3(div(delta(gross_profit), lag(gross_profit))), indrank(div(assets, revenue)))",profitability x intangibles,3,0.3157,0.4200,0.7522,1.0000,1.0000,1.0000,0.7919
+"add(delta(div(revenue, equity)), rank(div(goodwill, gross_profit)))",profitability x intangibles,4,-0.3173,-0.9935,0.7510,1.0000,1.0000,1.0000,0.7918
+"add(div(sub(net_income, operating_income), equity), div(goodwill, sga))",profitability x intangibles,4,-2.4670,-2.2229,0.0136,1.0000,1.0000,0.5645,0.1602
+"add(div(delta(cfo), lag(revenue)), div(goodwill, sga))",profitability x intangibles,4,-1.9536,-2.3702,0.0507,1.0000,1.0000,1.0000,0.3724
+"sub(indrank(div(equity, net_income)), indrank(div(revenue, intangibles)))",profitability x intangibles,4,-2.2333,-2.5193,0.0255,1.0000,1.0000,0.7658,0.2483
+"max(rank(div(assets, equity)), rank(div(equity, rnd)))",profitability x intangibles,4,-2.4983,-2.0748,0.0125,1.0000,1.0000,0.5464,0.1500
+"sub(rank(div(sub(revenue, net_income), equity)), rank(growth(goodwill)))",profitability x intangibles,5,1.9861,0.9762,0.0470,1.0000,1.0000,1.0000,0.3575
+"add(neg(div(assets, equity)), rank(div(goodwill, rnd)))",profitability x intangibles,5,0.2309,-1.5885,0.8174,1.0000,1.0000,1.0000,0.7957
+"mul(div(sub(net_income, operating_income), equity), div(goodwill, sga))",profitability x intangibles,5,2.2411,1.4207,0.0250,1.0000,1.0000,0.7657,0.2451
+"sub(indrank(div(equity, net_income)), indrank(div(revenue, assets)))",profitability x intangibles,5,-3.2777,-2.6774,0.0010,0.2930,0.2847,0.2023,0.0182
+"add(rank(div(assets, equity)), rank(div(equity, goodwill)))",profitability x intangibles,5,-1.8710,0.8033,0.0613,1.0000,1.0000,1.0000,0.4100
+"sub(indrank(div(equity, net_income)), indrank(div(cfo, assets)))",profitability x intangibles,6,-1.3641,0.3378,0.1725,1.0000,1.0000,1.0000,0.6121
+"max(rank(div(net_income, equity)), rank(div(equity, rnd)))",profitability x intangibles,6,-3.1408,-2.8535,0.0017,0.4718,0.4516,0.2172,0.0280
+"mul(rank(div(cfo, gross_profit)), rank(div(delta(revenue), lag(goodwill))))",profitability x intangibles,6,-0.8284,-1.0683,0.4074,1.0000,1.0000,1.0000,0.7395
+"sub(div(gross_profit, operating_income), div(assets, goodwill))",profitability x intangibles,6,-1.3407,-2.8193,0.1800,1.0000,1.0000,1.0000,0.6195
+"add(rank(div(assets, revenue)), rank(div(equity, rnd)))",profitability x intangibles,6,-2.8826,-3.2424,0.0039,1.0000,1.0000,0.2794,0.0591
+"sub(indrank(div(equity, net_income)), indrank(div(revenue, net_income)))",profitability x intangibles,7,-1.1007,-1.6775,0.2710,1.0000,1.0000,1.0000,0.6858
+"add(rank(div(cfo, revenue)), rank(div(assets, sga)))",profitability x intangibles,7,-1.9028,-1.3904,0.0571,1.0000,1.0000,1.0000,0.3956
+"add(indrank(growth(operating_income)), indrank(div(delta(sga), lag(intangibles))))",profitability x intangibles,7,-0.9665,0.3209,0.3338,1.0000,1.0000,1.0000,0.7149
+"max(rank(div(assets, net_income)), rank(div(equity, rnd)))",profitability x intangibles,7,-3.4169,-2.4645,0.0006,0.1774,0.1755,0.2017,0.0115
+"max(rank(div(revenue, equity)), rank(div(equity, rnd)))",profitability x intangibles,7,-3.0022,-1.8604,0.0027,0.7505,0.7076,0.2743,0.0423
+"sub(growth(assets), div(delta(market_cap), lag(net_income)))",profitability x valuation,1,-0.2259,1.1435,0.8213,1.0000,1.0000,1.0000,0.7959
+"sub(div(delta(cfo), lag(gross_profit)), div(delta(dividends), lag(revenue)))",profitability x valuation,1,-1.1011,1.2091,0.2709,1.0000,1.0000,1.0000,0.6857
+"add(indrank(growth3(revenue)), indrank(div(delta(dividends), lag(dividends))))",profitability x valuation,1,-0.4639,0.3290,0.6427,1.0000,1.0000,1.0000,0.7822
+"add(div(delta(revenue), lag(cfo)), growth(cfo))",profitability x valuation,1,0.2675,0.6630,0.7891,1.0000,1.0000,1.0000,0.7942
+"sub(rank(div(delta(net_income), lag(cfo))), rank(div(net_income, cfo)))",profitability x valuation,1,-0.4776,1.6948,0.6329,1.0000,1.0000,1.0000,0.7811
+"sub(vol3(div(delta(net_income), lag(cfo))), rank(div(net_income, cfo)))",profitability x valuation,2,1.6583,2.5008,0.0973,1.0000,1.0000,1.0000,0.5028
+"add(div(delta(cfo), lag(gross_profit)), div(delta(dividends), lag(revenue)))",profitability x valuation,2,-0.6532,0.7981,0.5137,1.0000,1.0000,1.0000,0.7637
+"mul(div(delta(gross_profit), lag(revenue)), div(cfo, net_income))",profitability x valuation,2,-0.4649,-0.3600,0.6420,1.0000,1.0000,1.0000,0.7821
+"add(div(delta(revenue), lag(cfo)), growth(equity))",profitability x valuation,2,-0.4037,-0.6087,0.6864,1.0000,1.0000,1.0000,0.7866
+"add(div(delta(operating_income), lag(assets)), div(equity, revenue))",profitability x valuation,2,-2.4183,-2.4928,0.0156,1.0000,1.0000,0.5772,0.1769
+"add(div(delta(operating_income), vol3(assets)), div(equity, revenue))",profitability x valuation,3,-2.3684,-0.5213,0.0179,1.0000,1.0000,0.6217,0.1949
+"add(rank(div(delta(net_income), lag(cfo))), rank(div(net_income, cfo)))",profitability x valuation,3,-1.1295,-1.1125,0.2587,1.0000,1.0000,1.0000,0.6788
+"sub(rank(div(delta(net_income), lag(cfo))), rank(div(revenue, cfo)))",profitability x valuation,3,-1.3345,-0.7930,0.1820,1.0000,1.0000,1.0000,0.6215
+"add(div(cfo, operating_income), div(sub(market_cap, revenue), cfo))",profitability x valuation,3,0.4151,-0.8523,0.6781,1.0000,1.0000,1.0000,0.7859
+"sub(rank(div(delta(revenue), lag(revenue))), rank(growth(equity)))",profitability x valuation,3,1.3551,1.7068,0.1754,1.0000,1.0000,1.0000,0.6150
+"sub(vol3(div(delta(market_cap), lag(cfo))), rank(div(net_income, cfo)))",profitability x valuation,4,3.4060,0.4083,0.0007,0.1846,0.1820,0.2017,0.0120
+"sub(rank(div(delta(operating_income), lag(cfo))), rank(div(revenue, cfo)))",profitability x valuation,4,-1.1624,-0.4359,0.2451,1.0000,1.0000,1.0000,0.6706
+"add(div(operating_income, net_income), growth3(revenue))",profitability x valuation,4,0.0975,0.4308,0.9224,1.0000,1.0000,1.0000,0.7992
+"sub(growth3(div(delta(revenue), lag(revenue))), rank(growth(equity)))",profitability x valuation,4,0.8860,-0.6563,0.3756,1.0000,1.0000,1.0000,0.7298
+"add(rank(div(operating_income, cfo)), rank(div(dividends, market_cap)))",profitability x valuation,4,-2.2417,-1.6814,0.0250,1.0000,1.0000,0.7657,0.2449
+"mul(div(cfo, assets), div(delta(net_income), lag(cfo)))",profitability x valuation,5,-1.1483,-0.2089,0.2508,1.0000,1.0000,1.0000,0.6741
+"sub(rank(div(cfo, gross_profit)), rank(growth(equity)))",profitability x valuation,5,-0.2873,0.0962,0.7739,1.0000,1.0000,1.0000,0.7933
+"sub(div(delta(cfo), lag(equity)), div(revenue, market_cap))",profitability x valuation,5,-0.1203,-0.7233,0.9043,1.0000,1.0000,1.0000,0.7988
+"add(indrank(growth(gross_profit)), indrank(div(delta(cfo), lag(equity))))",profitability x valuation,5,0.1030,1.2460,0.9180,1.0000,1.0000,1.0000,0.7991
+"mul(rank(div(operating_income, cfo)), rank(div(dividends, market_cap)))",profitability x valuation,5,0.8183,0.8574,0.4132,1.0000,1.0000,1.0000,0.7411
+"mul(rank(growth3(operating_income)), rank(growth3(cfo)))",profitability x valuation,6,0.3920,0.2685,0.6950,1.0000,1.0000,1.0000,0.7874
+"mul(indrank(div(delta(revenue), lag(assets))), indrank(div(sub(net_income, cfo), equity)))",profitability x valuation,6,0.1327,-0.0171,0.8944,1.0000,1.0000,1.0000,0.7986
+"mul(div(delta(operating_income), vol3(assets)), div(equity, revenue))",profitability x valuation,6,-1.7891,0.3274,0.0736,1.0000,1.0000,1.0000,0.4467
+"add(div(delta(equity), lag(assets)), div(equity, revenue))",profitability x valuation,6,-2.8935,-2.9362,0.0038,1.0000,0.9868,0.2794,0.0573
+"sub(vol3(div(delta(market_cap), lag(cfo))), rank(div(net_income, dividends)))",profitability x valuation,6,1.7577,-0.6553,0.0788,1.0000,1.0000,1.0000,0.4605
+"add(abs(div(operating_income, cfo)), rank(div(dividends, market_cap)))",profitability x valuation,7,-2.0442,-0.7704,0.0409,1.0000,1.0000,1.0000,0.3311
+"add(rank(div(operating_income, equity)), rank(div(dividends, market_cap)))",profitability x valuation,7,-2.2766,-1.8118,0.0228,1.0000,1.0000,0.7349,0.2305
+"add(rank(div(delta(assets), lag(cfo))), rank(div(equity, cfo)))",profitability x valuation,7,-2.0789,-1.8303,0.0376,1.0000,1.0000,1.0000,0.3155
+"add(mean3(div(operating_income, cfo)), rank(div(dividends, market_cap)))",profitability x valuation,7,-2.0366,-1.4202,0.0417,1.0000,1.0000,1.0000,0.3346
+"add(div(delta(operating_income), lag(assets)), div(operating_income, revenue))",profitability x valuation,7,-2.7093,-2.2358,0.0067,1.0000,1.0000,0.3555,0.0925
+"add(rank(div(inventory, receivables)), rank(div(delta(interest), lag(interest))))",accruals x quality,1,0.5412,1.1466,0.5883,1.0000,1.0000,1.0000,0.7755
+"mul(div(assets, inventory), div(gross_profit, net_income))",accruals x quality,1,-2.5204,-2.9765,0.0117,1.0000,1.0000,0.5367,0.1431
+"sub(rank(div(inventory, payables)), rank(div(cfo, gross_profit)))",accruals x quality,1,-0.1048,1.3041,0.9166,1.0000,1.0000,1.0000,0.7991
+"mul(indrank(div(inventory, assets)), indrank(growth3(cfo)))",accruals x quality,1,-0.2194,-1.4304,0.8263,1.0000,1.0000,1.0000,0.7961
+"sub(growth3(assets), growth(net_income))",accruals x quality,1,1.4709,0.4182,0.1413,1.0000,1.0000,1.0000,0.5755
+"mul(indrank(div(inventory, cfo)), indrank(growth3(cfo)))",accruals x quality,2,0.2018,-0.8644,0.8401,1.0000,1.0000,1.0000,0.7967
+"add(rank(div(liabilities, receivables)), rank(div(delta(interest), lag(interest))))",accruals x quality,2,0.5788,-1.7539,0.5627,1.0000,1.0000,1.0000,0.7718
+"add(indrank(div(inventory, assets)), indrank(growth3(cfo)))",accruals x quality,2,0.0989,1.8939,0.9212,1.0000,1.0000,1.0000,0.7992
+"sub(rank(div(sub(payables, current_liabilities), current_liabilities)), rank(div(delta(assets), lag(gross_profit))))",accruals x quality,2,-1.3375,0.0614,0.1811,1.0000,1.0000,1.0000,0.6205
+"min(indrank(div(inventory, assets)), indrank(growth3(cfo)))",accruals x quality,2,-1.2977,0.0206,0.1944,1.0000,1.0000,1.0000,0.6328
+"sub(growth3(current_liabilities), growth(net_income))",accruals x quality,3,1.7960,0.2447,0.0725,1.0000,1.0000,1.0000,0.4436
+"add(rank(growth(current_liabilities)), rank(growth(gross_profit)))",accruals x quality,3,-0.2987,0.7240,0.7652,1.0000,1.0000,1.0000,0.7928
+"sub(indrank(div(current_liabilities, payables)), indrank(div(sub(interest, liabilities), assets)))",accruals x quality,3,1.5984,0.1722,0.1099,1.0000,1.0000,1.0000,0.5272
+"sub(indrank(div(delta(current_liabilities), lag(current_liabilities))), indrank(div(delta(net_income), lag(gross_profit))))",accruals x quality,3,1.8731,0.0610,0.0611,1.0000,1.0000,1.0000,0.4090
+"sub(growth3(assets), growth(cfo))",accruals x quality,3,0.7491,0.3425,0.4538,1.0000,1.0000,1.0000,0.7513
+"sub(div(net_income, payables), div(interest, retained_earnings))",accruals x quality,4,-0.6891,-2.4832,0.4908,1.0000,1.0000,1.0000,0.7593
+"mul(growth(receivables), growth(gross_profit))",accruals x quality,4,0.7396,1.6019,0.4596,1.0000,1.0000,1.0000,0.7527
+"sub(indrank(div(delta(current_liabilities), lag(current_liabilities))), indrank(div(delta(cfo), lag(gross_profit))))",accruals x quality,4,1.1604,-0.8177,0.2459,1.0000,1.0000,1.0000,0.6711
+"sub(growth(div(current_liabilities, payables)), indrank(div(sub(interest, liabilities), assets)))",accruals x quality,4,1.2357,1.5614,0.2166,1.0000,1.0000,1.0000,0.6509
+"sub(slog(div(delta(current_liabilities), lag(current_liabilities))), indrank(div(delta(net_income), lag(gross_profit))))",accruals x quality,4,2.0017,-0.2282,0.0453,1.0000,1.0000,1.0000,0.3504
+"sub(growth3(liabilities), growth(net_income))",accruals x quality,5,2.2401,0.6534,0.0251,1.0000,1.0000,0.7657,0.2455
+"add(rank(div(delta(payables), lag(cfo))), rank(growth3(assets)))",accruals x quality,5,0.0218,0.5025,0.9826,1.0000,1.0000,1.0000,0.8000
+"sub(indrank(div(delta(current_liabilities), lag(current_liabilities))), mean3(div(delta(net_income), lag(gross_profit))))",accruals x quality,5,0.7032,1.7577,0.4819,1.0000,1.0000,1.0000,0.7575
+"mul(div(net_income, inventory), div(gross_profit, net_income))",accruals x quality,5,0.0264,-1.7549,0.9790,1.0000,1.0000,1.0000,0.7999
+"div(div(assets, inventory), div(gross_profit, net_income))",accruals x quality,5,-3.0703,-3.3371,0.0021,0.5988,0.5689,0.2481,0.0347
+"sub(slog(div(delta(current_liabilities), lag(gross_profit))), indrank(div(delta(net_income), lag(gross_profit))))",accruals x quality,6,2.0861,-0.0210,0.0370,1.0000,1.0000,1.0000,0.3122
+"sub(indrank(growth(cfo)), indrank(growth(net_income)))",accruals x quality,6,0.8914,0.0239,0.3727,1.0000,1.0000,1.0000,0.7289
+"mul(rank(div(receivables, cfo)), rank(div(retained_earnings, gross_profit)))",accruals x quality,6,0.4438,0.3306,0.6572,1.0000,1.0000,1.0000,0.7838
+"add(rank(div(assets, current_liabilities)), rank(div(delta(liabilities), lag(retained_earnings))))",accruals x quality,6,-2.0977,-2.3686,0.0359,1.0000,1.0000,1.0000,0.3071
+"sub(indrank(div(delta(current_liabilities), lag(current_liabilities))), indrank(div(mean3(net_income), lag(gross_profit))))",accruals x quality,6,2.4268,2.1215,0.0152,1.0000,1.0000,0.5762,0.1739
+"mul(div(assets, inventory), div(assets, net_income))",accruals x quality,7,-3.6332,-3.3273,0.0003,0.0784,0.0784,0.2017,0.0054
+"mul(div(retained_earnings, inventory), div(gross_profit, net_income))",accruals x quality,7,-1.2519,-3.2115,0.2106,1.0000,1.0000,1.0000,0.6463
+"sub(div(assets, inventory), div(gross_profit, net_income))",accruals x quality,7,-0.2266,-1.0665,0.8207,1.0000,1.0000,1.0000,0.7959
+"div(div(assets, inventory), div(inventory, net_income))",accruals x quality,7,-3.1647,-3.2432,0.0016,0.4346,0.4176,0.2172,0.0260
+"add(indrank(growth(current_liabilities)), indrank(growth3(interest)))",accruals x quality,7,0.4072,0.9116,0.6839,1.0000,1.0000,1.0000,0.7864
+"mul(div(dividends, cfo), div(debt, stock_comp))",valuation x financing,1,-3.3077,-2.0527,0.0009,0.2634,0.2578,0.2023,0.0166
+"add(rank(div(delta(revenue), lag(cfo))), rank(div(delta(stock_comp), lag(equity))))",valuation x financing,1,0.3216,1.5613,0.7477,1.0000,1.0000,1.0000,0.7916
+"mul(rank(div(dividends, cfo)), rank(growth3(stock_comp)))",valuation x financing,1,-0.9402,-0.8490,0.3471,1.0000,1.0000,1.0000,0.7200
+"add(indrank(div(market_cap, dividends)), indrank(growth(assets)))",valuation x financing,1,0.5447,0.5463,0.5859,1.0000,1.0000,1.0000,0.7752
+"mul(div(market_cap, equity), div(debt, stock_comp))",valuation x financing,1,-3.3022,-2.8565,0.0010,0.2686,0.2619,0.2023,0.0169
+"mul(indrank(div(equity, market_cap)), indrank(growth3(assets)))",valuation x financing,2,-1.9702,-0.6540,0.0488,1.0000,1.0000,1.0000,0.3648
+"avg(div(market_cap, equity), div(debt, stock_comp))",valuation x financing,2,-2.9781,-2.2309,0.0029,0.8120,0.7627,0.2794,0.0453
+"add(rank(div(delta(debt), lag(cfo))), rank(div(delta(stock_comp), lag(equity))))",valuation x financing,2,-0.8586,1.3312,0.3905,1.0000,1.0000,1.0000,0.7345
+"sub(rank(div(cfo, net_income)), rank(div(dividends, stock_comp)))",valuation x financing,2,2.8580,1.2379,0.0043,1.0000,1.0000,0.2794,0.0631
+"mul(rank(div(market_cap, cfo)), rank(growth3(debt)))",valuation x financing,2,0.7148,0.3558,0.4747,1.0000,1.0000,1.0000,0.7560
+"mul(indrank(div(sub(revenue, dividends), market_cap)), indrank(growth3(dividends)))",valuation x financing,3,-1.7498,-1.6449,0.0802,1.0000,1.0000,1.0000,0.4639
+"mul(indrank(div(equity, market_cap)), indrank(growth(assets)))",valuation x financing,3,-1.6393,-0.3030,0.1012,1.0000,1.0000,1.0000,0.5107
+"mul(div(dividends, equity), div(buybacks, dividends))",valuation x financing,3,0.7206,1.5254,0.4711,1.0000,1.0000,1.0000,0.7552
+"sub(indrank(growth(dividends)), indrank(div(delta(stock_comp), lag(equity))))",valuation x financing,3,0.6298,-1.6187,0.5288,1.0000,1.0000,1.0000,0.7664
+"avg(div(assets, equity), div(debt, stock_comp))",valuation x financing,3,-2.7138,-2.0046,0.0067,1.0000,1.0000,0.3555,0.0915
+"add(indrank(div(delta(dividends), lag(revenue))), indrank(div(assets, dividends)))",valuation x financing,4,0.1258,1.9490,0.8999,1.0000,1.0000,1.0000,0.7987
+"avg(div(assets, equity), div(debt, buybacks))",valuation x financing,4,-1.1113,-1.4381,0.2664,1.0000,1.0000,1.0000,0.6833
+"mul(div(market_cap, equity), div(net_income, stock_comp))",valuation x financing,4,-2.2876,-2.9310,0.0222,1.0000,1.0000,0.7275,0.2261
+"mul(rank(div(sub(net_income, dividends), market_cap)), rank(div(sub(dividends, debt), assets)))",valuation x financing,4,-1.7113,-0.6088,0.0870,1.0000,1.0000,1.0000,0.4805
+"avg(div(market_cap, equity), div(debt, assets))",valuation x financing,4,1.4315,-0.1951,0.1523,1.0000,1.0000,1.0000,0.5894
+"sub(square(div(cfo, net_income)), rank(div(dividends, stock_comp)))",valuation x financing,5,1.3991,0.4092,0.1618,1.0000,1.0000,1.0000,0.6005
+"div(rank(div(cfo, net_income)), rank(div(dividends, stock_comp)))",valuation x financing,5,3.2136,2.3252,0.0013,0.3670,0.3552,0.2172,0.0224
+"mul(rank(growth3(revenue)), rank(div(delta(assets), lag(stock_comp))))",valuation x financing,5,0.0496,0.9103,0.9604,1.0000,1.0000,1.0000,0.7998
+"mul(div(dividends, cfo), div(equity, stock_comp))",valuation x financing,5,-3.4842,-2.1227,0.0005,0.1382,0.1372,0.2017,0.0092
+"add(rank(div(cfo, market_cap)), rank(growth3(buybacks)))",valuation x financing,5,0.5463,0.7466,0.5849,1.0000,1.0000,1.0000,0.7751
+"add(rank(div(sub(equity, net_income), revenue)), rank(div(delta(debt), lag(debt))))",valuation x financing,6,-2.9572,-2.2783,0.0031,0.8692,0.8133,0.2794,0.0480
+"div(rank(div(cfo, net_income)), rank(div(dividends, debt)))",valuation x financing,6,0.6872,1.9130,0.4920,1.0000,1.0000,1.0000,0.7595
+"mul(div(stock_comp, cfo), div(debt, stock_comp))",valuation x financing,6,-2.8661,-1.4885,0.0042,1.0000,1.0000,0.2794,0.0617
+"sub(growth3(revenue), div(assets, debt))",valuation x financing,6,0.2414,0.7820,0.8093,1.0000,1.0000,1.0000,0.7953
+"mul(div(dividends, revenue), div(debt, stock_comp))",valuation x financing,6,-3.5245,-2.2587,0.0004,0.1188,0.1184,0.2017,0.0080
+"sub(indrank(growth3(cfo)), indrank(div(stock_comp, assets)))",valuation x financing,7,-2.3334,-0.2646,0.0196,1.0000,1.0000,0.6567,0.2082
+"mul(rank(div(sub(equity, revenue), revenue)), rank(div(stock_comp, dividends)))",valuation x financing,7,1.5789,0.0548,0.1144,1.0000,1.0000,1.0000,0.5349
+"sub(div(market_cap, equity), div(debt, stock_comp))",valuation x financing,7,3.0367,1.4656,0.0024,0.6698,0.6339,0.2601,0.0383
+"mul(rank(div(delta(market_cap), lag(dividends))), rank(div(dividends, debt)))",valuation x financing,7,0.4422,0.1113,0.6584,1.0000,1.0000,1.0000,0.7839
+"mul(div(dividends, cfo), div(debt, net_income))",valuation x financing,7,-2.5291,-3.2890,0.0114,1.0000,1.0000,0.5367,0.1404
+"add(div(inventory, capex), div(sub(current_liabilities, cfo), inventory))",investment x accruals,1,2.3981,1.9585,0.0165,1.0000,1.0000,0.5900,0.1841
+"add(growth3(assets), div(cfo, assets))",investment x accruals,1,0.1793,0.6038,0.8577,1.0000,1.0000,1.0000,0.7974
+"mul(rank(div(delta(inventory), lag(ppe))), rank(div(sub(cfo, current_liabilities), receivables)))",investment x accruals,1,-0.5995,-0.9052,0.5488,1.0000,1.0000,1.0000,0.7697
+"sub(rank(div(capex, inventory)), rank(div(receivables, net_income)))",investment x accruals,1,-0.1996,-0.9087,0.8418,1.0000,1.0000,1.0000,0.7968
+"sub(rank(div(delta(current_assets), lag(assets))), rank(growth3(cfo)))",investment x accruals,1,1.5513,-1.0238,0.1208,1.0000,1.0000,1.0000,0.5456
+"sub(growth(ppe), div(assets, current_liabilities))",investment x accruals,2,1.9728,1.4699,0.0485,1.0000,1.0000,1.0000,0.3636
+"mul(rank(div(delta(inventory), lag(ppe))), mean3(div(sub(cfo, current_liabilities), receivables)))",investment x accruals,2,0.0793,-1.5074,0.9368,1.0000,1.0000,1.0000,0.7995
+"sub(rank(div(delta(inventory), lag(ppe))), rank(div(sub(cfo, current_liabilities), receivables)))",investment x accruals,2,0.2383,1.4800,0.8117,1.0000,1.0000,1.0000,0.7954
+"mul(rank(div(abs(inventory), lag(ppe))), rank(div(sub(cfo, current_liabilities), receivables)))",investment x accruals,2,1.3714,-0.1702,0.1702,1.0000,1.0000,1.0000,0.6097
+"sub(indrank(div(delta(inventory), lag(ppe))), indrank(div(sub(current_liabilities, inventory), receivables)))",investment x accruals,2,-1.4259,1.3373,0.1539,1.0000,1.0000,1.0000,0.5914
+"min(rank(div(delta(current_assets), lag(assets))), rank(growth3(cfo)))",investment x accruals,3,-0.3706,-0.6888,0.7109,1.0000,1.0000,1.0000,0.7888
+"add(div(receivables, capex), div(sub(current_liabilities, cfo), inventory))",investment x accruals,3,1.3173,0.7894,0.1877,1.0000,1.0000,1.0000,0.6268
+"sub(rank(div(delta(current_assets), lag(assets))), rank(growth(cfo)))",investment x accruals,3,2.1516,-0.3350,0.0314,1.0000,1.0000,0.8965,0.2833
+"add(div(inventory, capex), div(sub(ppe, cfo), inventory))",investment x accruals,3,-0.8508,1.0657,0.3949,1.0000,1.0000,1.0000,0.7358
+"add(indrank(div(inventory, current_assets)), indrank(div(delta(net_income), lag(inventory))))",investment x accruals,3,-1.4474,2.1407,0.1478,1.0000,1.0000,1.0000,0.5839
+"sub(rank(div(inventory, current_assets)), rank(div(delta(current_liabilities), lag(assets))))",investment x accruals,4,-1.6258,-0.0422,0.1040,1.0000,1.0000,1.0000,0.5162
+"max(rank(div(delta(current_assets), lag(assets))), rank(growth(cfo)))",investment x accruals,4,1.0149,0.2414,0.3101,1.0000,1.0000,1.0000,0.7050
+"add(indrank(div(inventory, current_assets)), indrank(div(delta(net_income), neg(inventory))))",investment x accruals,4,0.9693,1.5875,0.3324,1.0000,1.0000,1.0000,0.7143
+"sub(rank(div(vol3(current_assets), lag(assets))), rank(growth3(cfo)))",investment x accruals,4,2.9299,1.4245,0.0034,0.9493,0.8849,0.2794,0.0519
+"max(indrank(div(inventory, current_assets)), indrank(div(delta(net_income), lag(inventory))))",investment x accruals,4,-0.9949,2.4066,0.3198,1.0000,1.0000,1.0000,0.7092
+"sub(growth(acquisitions), div(assets, current_liabilities))",investment x accruals,5,-1.4931,0.6962,0.1354,1.0000,1.0000,1.0000,0.5675
+"add(indrank(div(ppe, capex)), indrank(div(net_income, current_liabilities)))",investment x accruals,5,-2.8208,-2.6339,0.0048,1.0000,1.0000,0.2977,0.0696
+"mul(rank(div(acquisitions, current_assets)), rank(growth3(cfo)))",investment x accruals,5,-0.0596,0.9377,0.9525,1.0000,1.0000,1.0000,0.7997
+"mul(rank(div(delta(current_assets), lag(assets))), rank(growth(cfo)))",investment x accruals,5,1.7376,1.9734,0.0823,1.0000,1.0000,1.0000,0.4692
+"sub(growth(div(vol3(current_assets), lag(assets))), rank(growth3(cfo)))",investment x accruals,5,0.3843,-1.9967,0.7008,1.0000,1.0000,1.0000,0.7879
+"add(rank(growth(capex)), rank(div(current_liabilities, receivables)))",investment x accruals,6,-0.5655,-0.9100,0.5717,1.0000,1.0000,1.0000,0.7732
+"sub(rank(div(vol3(current_assets), lag(payables))), rank(growth3(cfo)))",investment x accruals,6,3.1301,0.2480,0.0017,0.4893,0.4666,0.2172,0.0290
+"sub(rank(div(delta(current_assets), lag(payables))), rank(growth(cfo)))",investment x accruals,6,2.6609,-0.5713,0.0078,1.0000,1.0000,0.3989,0.1040
+"mul(div(inventory, capex), div(sub(current_liabilities, cfo), inventory))",investment x accruals,6,0.5350,2.3119,0.5926,1.0000,1.0000,1.0000,0.7761
+"mul(div(delta(current_assets), lag(capex)), growth(cfo))",investment x accruals,6,1.0552,1.5421,0.2913,1.0000,1.0000,1.0000,0.6963
+"add(indrank(div(ppe, capex)), indrank(div(net_income, assets)))",investment x accruals,7,-2.4365,-2.6575,0.0148,1.0000,1.0000,0.5762,0.1705
+"sub(rank(div(current_assets, ppe)), rank(div(assets, receivables)))",investment x accruals,7,1.5425,1.8807,0.1230,1.0000,1.0000,1.0000,0.5490
+"add(div(sub(current_assets, capex), capex), growth3(receivables))",investment x accruals,7,2.4960,1.7879,0.0126,1.0000,1.0000,0.5464,0.1508
+"add(rank(div(delta(capex), lag(capex))), rank(div(delta(assets), lag(payables))))",investment x accruals,7,0.2437,0.1147,0.8075,1.0000,1.0000,1.0000,0.7952
+"add(mean3(div(ppe, capex)), indrank(div(net_income, current_liabilities)))",investment x accruals,7,-1.2971,-1.1957,0.1946,1.0000,1.0000,1.0000,0.6330
