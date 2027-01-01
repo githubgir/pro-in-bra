@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "corrflow"
+version = "0.1.0"
+description = "Conditional generation of financial correlation matrices by flow matching in GFT coordinates"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "torch>=2.2"]
+
+[project.optional-dependencies]
+benchmark = ["matplotlib", "skfolio"]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["corrflow"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

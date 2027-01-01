@@ -1,0 +1,16 @@
+{
+  "prices": null,
+  "train_end": "2011-12-31",
+  "test_start": "2015-01-01",
+  "evaluate_on": "test",
+  "n_assets": null,
+  "subsets": 4,
+  "window": 252,
+  "stride": 5,
+  "epochs": 60,
+  "width": 64,
+  "depth": 4,
+  "seeds": 5,
+  "workers": 4,
+  "out": "results"
+}
